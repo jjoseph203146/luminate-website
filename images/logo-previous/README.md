@@ -15,3 +15,14 @@ To switch back, copy each file onto its original path and restore the references
 `images/logo-mark.jpg` is an older L tile. Nothing in the site referenced it, so it was left where it is and not copied here.
 
 The giant footer “LUMINATE” wordmark is HTML text, not an image. It was not part of this backup.
+
+## V2 horizontal lockup (2026-12-03)
+
+`v2-horizontal-2026-12-03/` is a byte copy of the horizontal ivory lockup that replaced the files above, before the header changed to the A-beside-LUMINATE lockup.
+
+| Backup | Original path | Where it was referenced |
+| --- | --- | --- |
+| `v2-horizontal-2026-12-03/luminate-horizontal-ivory.svg` | `brand_assets/luminate-horizontal-ivory.svg` | Header (36px tall) and footer (32px tall) on the same pages, the home contact circle, and the portal card. |
+| `v2-horizontal-2026-12-03/luminate-horizontal-ivory.png` | `brand_assets/luminate-horizontal-ivory.png` | JSON-LD `logo` URL on those pages. |
+
+Those two files are still in `brand_assets/` as well. To put that horizontal lockup back, point the header, footer, contact circle, portal, and JSON-LD `logo` at them again.

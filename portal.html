@@ -43,7 +43,14 @@
     position:relative; width:100%; max-width:480px; padding:40px 32px; text-align:center;
     background:var(--gradient-floating); border:1px solid var(--line-14); border-radius:20px; box-shadow:var(--shadow-floating);
   }
-  .logo{width:240px; height:auto; border-radius:0; object-fit:contain; box-shadow:none;}
+  @font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2')}
+  .brand-lockup{display:inline-flex;align-items:center;gap:8px;flex:none;max-width:100%;color:inherit;text-decoration:none;line-height:1}
+  .brand-mark{width:46px;height:46px;flex:none;display:block;max-width:none}
+  .brand-words{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:4px;min-width:0}
+  .brand-name{font-family:Montserrat,Inter,system-ui,sans-serif;font-weight:400;font-size:24px;line-height:1;letter-spacing:.12em;color:#F5F5F7;white-space:nowrap}
+  .brand-tag{display:flex;align-items:center;justify-content:center;gap:6px;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:12px;line-height:1;letter-spacing:.14em;text-transform:uppercase;color:#A7AFBC;white-space:nowrap}
+  .brand-rule{width:10px;height:1px;flex:none;background:#3B6CFF}
   h1{margin:20px 0 8px; font-family:'Playfair Display',serif; font-weight:700; font-size:30px; line-height:1.2; letter-spacing:-0.03em;}
   p{margin:0; color:var(--dim); font-size:15px;}
   .actions{display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:28px;}
@@ -74,7 +81,7 @@
   "image": "https://luminatewebdesign.com/brand_assets/og-image.png",
   "logo": {
     "@type": "ImageObject",
-    "url": "https://luminatewebdesign.com/brand_assets/luminate-horizontal-ivory.png"
+    "url": "https://luminatewebdesign.com/brand_assets/luminate-lockup.png"
   },
   "priceRange": "$750-$3,500+",
   "address": {
@@ -156,7 +163,13 @@
 <body>
   <div class="grain" aria-hidden="true"></div>
   <main class="card">
-    <img class="logo" src="/brand_assets/luminate-horizontal-ivory.svg" alt="Luminate" width="240" height="62">
+    <div class="brand-lockup" style="margin:0 auto">
+<img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
+        <span class="brand-words">
+          <span class="brand-name">LUMINATE</span>
+          <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
+        </span>
+    </div>
     <h1>The client portal is not available</h1>
     <p>Sign-in to the client portal has been turned off. For anything about your website, a change request or an invoice, get in touch and we will take care of it.</p>
     <div class="actions">
