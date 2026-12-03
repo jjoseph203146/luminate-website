@@ -59,7 +59,37 @@
     },
     {
       "source": "/faq/index.html",
-      "destination": "/faq",
+      "destination": "/pricing#faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq",
+      "destination": "/pricing#faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/",
+      "destination": "/pricing#faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/case-studies/index.html",
+      "destination": "/case-studies",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/j15-tennis-academy/index.html",
+      "destination": "/case-studies/j15-tennis-academy",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/mondi-outdoor-services/index.html",
+      "destination": "/case-studies/mondi-outdoor-services",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/there-is-hope-ministries/index.html",
+      "destination": "/case-studies/there-is-hope-ministries",
       "permanent": true
     },
     {
@@ -70,8 +100,20 @@
   ],
   "rewrites": [
     {
-      "source": "/faq",
-      "destination": "/faq/index.html"
+      "source": "/case-studies",
+      "destination": "/case-studies/index.html"
+    },
+    {
+      "source": "/case-studies/j15-tennis-academy",
+      "destination": "/case-studies/j15-tennis-academy/index.html"
+    },
+    {
+      "source": "/case-studies/mondi-outdoor-services",
+      "destination": "/case-studies/mondi-outdoor-services/index.html"
+    },
+    {
+      "source": "/case-studies/there-is-hope-ministries",
+      "destination": "/case-studies/there-is-hope-ministries/index.html"
     },
     {
       "source": "/contact",
