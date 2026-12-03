@@ -59,7 +59,27 @@
     },
     {
       "source": "/faq/index.html",
-      "destination": "/faq",
+      "destination": "/pricing#faq",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/pricing#faq",
+      "permanent": true
+    },
+    {
+      "source": "/faq/",
+      "destination": "/pricing#faq",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/index.html",
+      "destination": "/case-studies",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/j15-tennis-academy/index.html",
+      "destination": "/case-studies/j15-tennis-academy",
       "permanent": true
     },
     {
@@ -70,8 +90,12 @@
   ],
   "rewrites": [
     {
-      "source": "/faq",
-      "destination": "/faq/index.html"
+      "source": "/case-studies",
+      "destination": "/case-studies/index.html"
+    },
+    {
+      "source": "/case-studies/j15-tennis-academy",
+      "destination": "/case-studies/j15-tennis-academy/index.html"
     },
     {
       "source": "/contact",
