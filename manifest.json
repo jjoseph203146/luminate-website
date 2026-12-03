@@ -10,13 +10,13 @@
   "theme_color": "#0D1B2E",
   "icons": [
     {
-      "src": "images/favicon-180.png",
+      "src": "/apple-touch-icon-180.png",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "images/favicon-180.png",
+      "src": "/apple-touch-icon-180.png",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "maskable"
