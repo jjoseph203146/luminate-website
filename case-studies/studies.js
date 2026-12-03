@@ -238,6 +238,104 @@
       ],
       quote: null,
       quoteAttribution: 'Jacob Mondi, Owner, Mondi Outdoor Services'
+    },
+    {
+      id: 'there-is-hope-ministries',
+      client: 'There Is H.O.P.E. Ministries',
+      location: '',
+      liveUrl: 'https://www.thereishopeministries.org/',
+      contactPath: '/contact',
+      result: 'A ministry homepage that took 20.6 seconds to show on a phone now shows in 1.2.',
+      headline: 'A ministry homepage that took 20.6 seconds to show on a phone now shows in 1.2.',
+      cardLine: 'A ministry with no website before, now easy to understand, join, and contact.',
+      cardImage: {
+        src: '/images/case-studies/hope-home-desktop.webp',
+        alt: 'There Is H.O.P.E. Ministries homepage on a desktop screen.',
+        width: 1200,
+        height: 844
+      },
+      lede: 'A clear path to understand the ministry, join, and get in contact.',
+      person: 'There Is H.O.P.E. Ministries, led by Sis Tahalia. Live at thereishopeministries.org.',
+      stats: [
+        { value: '1.2s', label: 'Mobile Largest Contentful Paint, down from 20.6 seconds' },
+        { value: '100', label: 'Mobile performance score, up from 67' },
+        { value: '100', label: 'Desktop performance score' }
+      ],
+      statNote: 'Lighthouse. The before numbers are from the speed fix, about Nov 11, 2026. The after numbers are from Dec 2, 2026.',
+      problemHeading: 'No website, then a homepage too heavy for a phone.',
+      builtHeading: 'Pages to understand, join, and get in contact. And a faster homepage.',
+      beforeAfterHeading: 'Social media only, then a site that loads.',
+      ctaHeading: 'Want a ministry site that loads on a phone and makes it clear how to understand, join, and get in contact?',
+      ctaText: '',
+      problem: [
+        'There was no website. The ministry was only on social media and through word of mouth, so there was no single place to send someone who wanted to understand the work, join, or get in touch.',
+        'When a homepage was in place, it was too heavy to use well on a phone. A measured Lighthouse run put mobile Largest Contentful Paint at 20.6 seconds and the mobile performance score at 67.',
+        'The biggest causes were a 1.7 MB hero image and a 1.4 MB seal shown at about 50 pixels.',
+        'The goal was a site that helps anyone understand the ministry, its purpose, how to join, or how to get in contact, with Our Heart, Tea & Chat, the H.O.P.E. Journey, and contact easy to find, and a homepage that loads on a phone.'
+      ],
+      built: [
+        {
+          heading: 'The site',
+          paragraphs: [
+            'Pages for Our Heart, Tea & Chat, the H.O.P.E. Journey, and Contact, so someone can understand the ministry, its purpose, how to join, and how to get in touch.',
+            'There is a public contact path. The live site is [thereishopeministries.org](https://www.thereishopeministries.org/).'
+          ]
+        },
+        {
+          heading: 'The speed rebuild',
+          paragraphs: [
+            'About Nov 11, 2026, the oversized hero and seal were fixed.',
+            'A Dec 2, 2026 Lighthouse run scored mobile and desktop performance at 100, with mobile Largest Contentful Paint of 1.2 seconds.'
+          ]
+        },
+        {
+          heading: 'Care',
+          paragraphs: [
+            'There Is H.O.P.E. Ministries is on a Luminate care plan. Care covers hosting, updates, and small edits.'
+          ]
+        },
+        {
+          heading: 'Timeline',
+          timeline: [
+            { when: 'About Nov 11, 2026', text: 'Speed rebuild. Mobile Largest Contentful Paint was 20.6 seconds before the fix, and the mobile performance score was 67.' },
+            { when: 'Dec 2, 2026', text: 'Follow-up Lighthouse run: mobile Largest Contentful Paint 1.2 seconds, performance 100 on mobile and desktop.' },
+            { when: 'December 2026', text: 'After the latest updates, the site is just now launching in a real way.' }
+          ]
+        }
+      ],
+      outcome: 'The homepage now shows in 1.2 seconds on a phone, with a clear path to understand the ministry, join, and get in contact.',
+      before: [
+        'No website. Only social media and word of mouth.',
+        'No single place to understand the work, join, or get in touch.',
+        'The homepage that followed was too heavy on a phone: a 1.7 MB hero image and a 1.4 MB seal shown at about 50 pixels.',
+        'Mobile Largest Contentful Paint was 20.6 seconds. The mobile performance score was 67.'
+      ],
+      after: [
+        {
+          src: '/images/case-studies/hope-home-desktop.webp',
+          alt: 'There Is H.O.P.E. Ministries homepage on a desktop screen.',
+          width: 1200,
+          height: 844,
+          caption: 'Homepage, desktop'
+        },
+        {
+          src: '/images/case-studies/hope-home-mobile.webp',
+          alt: 'There Is H.O.P.E. Ministries homepage on a phone.',
+          width: 640,
+          height: 1385,
+          caption: 'Homepage, phone',
+          phone: true
+        },
+        {
+          src: '/images/case-studies/hope-contact-desktop.webp',
+          alt: 'There Is H.O.P.E. Ministries contact page on a desktop screen.',
+          width: 1200,
+          height: 844,
+          caption: 'Contact page, desktop'
+        }
+      ],
+      quote: null,
+      quoteAttribution: 'Sis Tahalia, There Is H.O.P.E. Ministries'
     }
   ];
 

@@ -25,6 +25,7 @@
 - [Case Studies](https://luminatewebdesign.com/case-studies): outcomes from client sites. The result is first, then the problem and the build
 - [J15 Tennis Academy](https://luminatewebdesign.com/case-studies/j15-tennis-academy): from social media only to 10+ paying clients in 2 months. Augusta, GA
 - [Mondi Outdoor Services](https://luminatewebdesign.com/case-studies/mondi-outdoor-services): 15+ quote requests since launch. Lawn care and landscaping in Athens and Augusta, GA
+- [There Is H.O.P.E. Ministries](https://luminatewebdesign.com/case-studies/there-is-hope-ministries): a phone homepage that took 20.6 seconds to show now shows in 1.2, with a clear path to understand the ministry, join, and get in contact
 - [Contractor Website Design Augusta GA](https://luminatewebdesign.com/contractor-website-design-augusta-ga): websites for contractors and home service businesses in the Augusta area
 - [Pricing](https://luminatewebdesign.com/pricing): one-time packages (Personal $350, Launch $750+, Growth $1,500+, Custom Systems $3,500+) and monthly Website Care (Essential $35, Professional $50, Growth $99; custom systems management is quoted case by case). Pricing questions live at the bottom of this page. /faq redirects here
 - [Privacy Policy](https://luminatewebdesign.com/privacy): what the contact form, analytics, and Stripe billing portal collect

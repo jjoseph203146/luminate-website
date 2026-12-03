@@ -88,6 +88,11 @@
       "permanent": true
     },
     {
+      "source": "/case-studies/there-is-hope-ministries/index.html",
+      "destination": "/case-studies/there-is-hope-ministries",
+      "permanent": true
+    },
+    {
       "source": "/contact/index.html",
       "destination": "/contact",
       "permanent": true
@@ -105,6 +110,10 @@
     {
       "source": "/case-studies/mondi-outdoor-services",
       "destination": "/case-studies/mondi-outdoor-services/index.html"
+    },
+    {
+      "source": "/case-studies/there-is-hope-ministries",
+      "destination": "/case-studies/there-is-hope-ministries/index.html"
     },
     {
       "source": "/contact",
