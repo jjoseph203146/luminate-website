@@ -122,6 +122,122 @@
       ],
       quote: null,
       quoteAttribution: 'Coach Jordan Dingle, Head Coach and Founder, J15 Tennis Academy'
+    },
+    {
+      id: 'mondi-outdoor-services',
+      client: 'Mondi Outdoor Services',
+      location: 'Athens and Augusta, GA',
+      liveUrl: 'https://www.mondioutdoor.com/',
+      contactPath: '/contact',
+      result: '15+ quote requests since launch.',
+      headline: '15+ quote requests since launch.',
+      cardLine: 'Lawn care and landscaping in Athens and Augusta, GA, with no website before.',
+      cardImage: {
+        src: '/images/case-studies/mondi-home-desktop.webp',
+        alt: 'Mondi Outdoor Services homepage on a desktop screen, with Get a free estimate on the first screen.',
+        width: 1200,
+        height: 844
+      },
+      lede: 'Mondi Outdoor Services is a lawn-care and landscaping company serving Athens and Augusta, GA. The site launched on Oct 25, 2026. As of December, it has brought in 15+ quote-form submissions.',
+      person: 'Jacob Mondi, Owner. Live at mondioutdoor.com.',
+      stats: [
+        { value: '15+', label: 'Quote requests since launch' },
+        { value: '26', label: 'Google search clicks from 304 impressions' },
+        { value: 'Both', label: 'City pages already in Google results' }
+      ],
+      statNote: '26 clicks from 304 impressions, an 8.6% click rate, Oct 23 to Dec 2, 2026. Average search position 52.8. The Athens and Augusta pages are already in the results. Their totals are not added to the 26.',
+      problemHeading: 'Nowhere to send a customer for a quote.',
+      builtHeading: 'A site for estimates, in both cities.',
+      beforeAfterHeading: 'No website, then a place to ask for an estimate.',
+      ctaHeading: 'Want a site that brings in quote requests and shows up in the cities you serve?',
+      ctaText: '',
+      problem: [
+        'Mondi Outdoor Services serves homeowners in Athens and Augusta, GA, with weekly property maintenance, cleanups, sod, irrigation, pressure washing, holiday lighting, and related outdoor work.',
+        'They had no website. There was nowhere to send a customer for a quote, around the clock. Leads came only from social media, referrals, and word of mouth. Many of the same questions had to be answered over the phone, every time.',
+        'The goal was a site people could use any time to request a quote, without phone tag. It needed to answer those questions, put a free-estimate call to action across the site, show finished work, introduce the company on video, and give each city its own page.'
+      ],
+      built: [
+        {
+          heading: 'The site',
+          paragraphs: [
+            'A "Get a free estimate" button sits in the header and on the first screen of the home page. The Athens page has "Get a Free Athens Estimate" and tap-to-call. The Augusta page has "Get a Free Augusta Estimate" and tap-to-call. The contact page is the estimate form itself.',
+            'Dedicated location pages at [/athens-ga](https://www.mondioutdoor.com/athens-ga) and [/augusta-ga](https://www.mondioutdoor.com/augusta-ga), plus a Christmas Lighting page, a Services page, and city mentions in the header and footer.',
+            'The Our Work page shows before-and-after photos from properties they have worked on.',
+            'The home page has a short introduction video from the team, with Mondi explaining the company, the work, and where they serve.',
+            'The site answers the questions that used to come in over the phone.'
+          ]
+        },
+        {
+          heading: 'Timeline',
+          timeline: [
+            { when: 'Oct 25, 2026', text: 'The site launched publicly at mondioutdoor.com. The sitemap was submitted to Google Search Console, and analytics was set up.' },
+            { when: 'Nov 11, 2026', text: 'An Instagram launch post went out.' },
+            { when: 'December 2026', text: '15+ quote-form submissions so far.' }
+          ]
+        }
+      ],
+      outcome: 'People can request an estimate any time, get the repeat answers on the site, and land on a page for the city they are in.',
+      before: [
+        'No website.',
+        'Nowhere to send a customer for a quote, any time.',
+        'Leads only from social media, referrals, and word of mouth.',
+        'The same questions answered over the phone, every time.'
+      ],
+      after: [
+        {
+          src: '/images/case-studies/mondi-home-desktop.webp',
+          alt: 'Mondi Outdoor Services homepage on a desktop screen, with Get a free estimate on the first screen.',
+          width: 1200,
+          height: 844,
+          caption: 'Homepage, desktop'
+        },
+        {
+          src: '/images/case-studies/mondi-home-mobile.webp',
+          alt: 'Mondi Outdoor Services homepage on a phone, with Get a free estimate on the first screen.',
+          width: 640,
+          height: 1385,
+          caption: 'Homepage, phone',
+          phone: true
+        },
+        {
+          src: '/images/case-studies/mondi-our-work-desktop.webp',
+          alt: 'Mondi Outdoor Services Our Work page on a desktop screen, with before-and-after photos and Get a free estimate in the header.',
+          width: 1200,
+          height: 844,
+          caption: 'Our Work, desktop'
+        },
+        {
+          src: '/images/case-studies/mondi-our-work-mobile.webp',
+          alt: 'Mondi Outdoor Services Our Work page on a phone, with before-and-after photos.',
+          width: 640,
+          height: 1385,
+          caption: 'Our Work, phone',
+          phone: true
+        },
+        {
+          src: '/images/case-studies/mondi-video-desktop.webp',
+          alt: 'Introduction video on the Mondi Outdoor Services home page, with the team outdoors.',
+          width: 1200,
+          height: 844,
+          caption: 'Introduction video, desktop'
+        },
+        {
+          src: '/images/case-studies/mondi-athens-desktop.webp',
+          alt: 'Mondi Outdoor Services Athens page on a desktop screen, with Get a Free Athens Estimate and tap-to-call.',
+          width: 1200,
+          height: 844,
+          caption: 'Athens page, desktop'
+        },
+        {
+          src: '/images/case-studies/mondi-augusta-desktop.webp',
+          alt: 'Mondi Outdoor Services Augusta page on a desktop screen, with Get a Free Augusta Estimate and tap-to-call.',
+          width: 1200,
+          height: 844,
+          caption: 'Augusta page, desktop'
+        }
+      ],
+      quote: null,
+      quoteAttribution: 'Jacob Mondi, Owner, Mondi Outdoor Services'
     }
   ];
 
@@ -263,7 +379,7 @@
     problemKicker.textContent = 'The problem';
     var problemH = el('h2', 'serif cs-h2');
     problemH.id = 'problem-heading';
-    problemH.textContent = 'No site to send people to.';
+    problemH.textContent = study.problemHeading || 'No site to send people to.';
     problem.appendChild(problemKicker);
     problem.appendChild(problemH);
     study.problem.forEach(function (text) { problem.appendChild(paragraph(text)); });
@@ -275,7 +391,7 @@
     builtKicker.textContent = 'What we built';
     var builtH = el('h2', 'serif cs-h2');
     builtH.id = 'built-heading';
-    builtH.textContent = 'A site for lessons, and a shop that takes the order.';
+    builtH.textContent = study.builtHeading || 'A site for lessons, and a shop that takes the order.';
     built.appendChild(builtKicker);
     built.appendChild(builtH);
 
@@ -319,7 +435,7 @@
     baKicker.textContent = 'Before and after';
     var baH = el('h2', 'serif cs-h2');
     baH.id = 'ba-heading';
-    baH.textContent = 'Social media only, then a site people can use.';
+    baH.textContent = study.beforeAfterHeading || 'Social media only, then a site people can use.';
     ba.appendChild(baKicker);
     ba.appendChild(baH);
 
@@ -366,9 +482,12 @@
     cta.setAttribute('aria-labelledby', 'cta-heading');
     var ctaH = el('h2', 'serif cs-h2');
     ctaH.id = 'cta-heading';
-    ctaH.textContent = 'Want a site that does this job?';
-    var ctaP = el('p', 'cs-copy');
-    ctaP.textContent = 'Tell us what people ask you over and over, and what you want the site to take off your plate.';
+    ctaH.textContent = study.ctaHeading || 'Want a site that does this job?';
+    var ctaCopy = study.ctaText === undefined
+      ? 'Tell us what people ask you over and over, and what you want the site to take off your plate.'
+      : study.ctaText;
+    var ctaP = ctaCopy ? el('p', 'cs-copy') : null;
+    if (ctaP) ctaP.textContent = ctaCopy;
     var actions = el('div', 'cs-actions');
     var live = el('a', 'btn btn-ghost');
     live.href = study.liveUrl;
@@ -381,7 +500,7 @@
     actions.appendChild(live);
     actions.appendChild(contact);
     cta.appendChild(ctaH);
-    cta.appendChild(ctaP);
+    if (ctaP) cta.appendChild(ctaP);
     cta.appendChild(actions);
     root.appendChild(cta);
   }
