@@ -60,17 +60,17 @@
     {
       "source": "/faq/index.html",
       "destination": "/pricing#faq",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/faq",
       "destination": "/pricing#faq",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/faq/",
       "destination": "/pricing#faq",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/case-studies/index.html",
