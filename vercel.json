@@ -93,6 +93,21 @@
       "permanent": true
     },
     {
+      "source": "/case-studies/odell-cleveland/index.html",
+      "destination": "/case-studies/odell-cleveland",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/florida-tennis-family/index.html",
+      "destination": "/case-studies/florida-tennis-family",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/realistic-impressions/index.html",
+      "destination": "/case-studies/realistic-impressions",
+      "permanent": true
+    },
+    {
       "source": "/contact/index.html",
       "destination": "/contact",
       "permanent": true
@@ -114,6 +129,18 @@
     {
       "source": "/case-studies/there-is-hope-ministries",
       "destination": "/case-studies/there-is-hope-ministries/index.html"
+    },
+    {
+      "source": "/case-studies/odell-cleveland",
+      "destination": "/case-studies/odell-cleveland/index.html"
+    },
+    {
+      "source": "/case-studies/florida-tennis-family",
+      "destination": "/case-studies/florida-tennis-family/index.html"
+    },
+    {
+      "source": "/case-studies/realistic-impressions",
+      "destination": "/case-studies/realistic-impressions/index.html"
     },
     {
       "source": "/contact",
