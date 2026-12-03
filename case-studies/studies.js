@@ -336,6 +336,308 @@
       ],
       quote: null,
       quoteAttribution: 'Sis Tahalia, There Is H.O.P.E. Ministries'
+    },
+    {
+      id: 'odell-cleveland',
+      client: 'Odell Cleveland',
+      location: 'Greensboro, NC, and Rock Hill, SC',
+      liveUrl: 'https://odellcleveland.com/',
+      contactPath: '/contact',
+      result: 'A site for faith leaders to start a strategy session and pay for coaching online.',
+      headline: 'A site for faith leaders to start a strategy session and pay for coaching online.',
+      cardLine: 'Greensboro, NC, and Rock Hill, SC. No website before, now a public home for the practice.',
+      cardImage: {
+        src: '/images/case-studies/odell-cleveland-home-desktop.webp',
+        alt: 'Odell Cleveland homepage on a desktop screen, with Schedule a Strategy Session on the first screen.',
+        width: 1200,
+        height: 844
+      },
+      lede: 'Odell Cleveland is a strategic-growth practice for faith leaders and organizations. Before the site, there was no website. odellcleveland.com launched publicly on Jul 13, 2026.',
+      person: 'Odell Cleveland. Live at odellcleveland.com. Offices in Greensboro, NC, and Rock Hill, SC, with clients nationwide virtually.',
+      stats: [
+        { value: '97', label: 'Mobile Lighthouse performance' },
+        { value: '154', label: 'Google search clicks, Mar 1 to Dec 3, 2026' },
+        { value: 'Path', label: 'Schedule a Strategy Session' }
+      ],
+      statNote: '154 clicks from 2,354 impressions, Mar 1 to Dec 3, 2026, on the non-www property. Average position 11.5. Recent days in that window may still change. Most of the clearly labeled search traffic is the brand name. This is not a search-traffic lift. Schedule a Strategy Session leads to the contact form.',
+      problemHeading: 'No website before.',
+      builtHeading: 'A site to start a strategy session and pay for coaching.',
+      beforeAfterHeading: 'No website, then a public home for the practice.',
+      ctaHeading: 'Want a site that makes starting a conversation and paying online the obvious next step?',
+      ctaText: '',
+      problem: [
+        'Odell Cleveland works with pastors, churches, and faith-based organizations on strategic partnerships, fractional executive leadership, and leadership coaching. He works in person from offices in North Carolina and South Carolina, and with clients across the country virtually.',
+        'There was no website. The practice needed a public site that presented the work and made it possible to start a strategy session and pay for coaching online.',
+        'A visitor should be able to understand the work, start a strategy session, and pay for a coaching plan without a long email chain.'
+      ],
+      built: [
+        {
+          heading: 'The site',
+          paragraphs: [
+            'Pages for About, Services, Pricing, Resources, and Contact, plus related public paths.',
+            'A "Schedule a Strategy Session" call to action sits in the header and on the first screen of the home, services, and contact pages. That button leads to the contact form, where a visitor can describe the organization and the service they want.',
+            'Online payment for coaching plans is on the pricing page. The live site is [odellcleveland.com](https://odellcleveland.com/).'
+          ]
+        },
+        {
+          heading: 'Care',
+          paragraphs: [
+            'Odell Cleveland is on a Luminate care plan. Care covers hosting, updates, and small edits.'
+          ]
+        },
+        {
+          heading: 'Timeline',
+          timeline: [
+            { when: 'Jul 13, 2026', text: 'The site launched publicly at odellcleveland.com.' },
+            { when: 'Dec 2, 2026', text: 'Lighthouse run: mobile performance 97, desktop 89, mobile Largest Contentful Paint 2.3 seconds.' }
+          ],
+          paragraphs: [
+            'The work came as a referral from Alicia Fitts.',
+            'This study does not claim a count of booked strategy sessions or payments. Schedule a Strategy Session goes to the contact form.'
+          ]
+        }
+      ],
+      outcome: 'The site presents the practice, puts Schedule a Strategy Session on the first screen, and lets someone pay for a coaching plan online.',
+      before: [
+        'No website.',
+        'No public page to start a strategy session.',
+        'No way to pay for a coaching plan online.'
+      ],
+      after: [
+        {
+          src: '/images/case-studies/odell-cleveland-home-desktop.webp',
+          alt: 'Odell Cleveland homepage on a desktop screen, with Schedule a Strategy Session on the first screen.',
+          width: 1200,
+          height: 844,
+          caption: 'Homepage, desktop'
+        },
+        {
+          src: '/images/case-studies/odell-cleveland-home-mobile.webp',
+          alt: 'Odell Cleveland homepage on a phone, with Schedule a Strategy Session on the first screen.',
+          width: 640,
+          height: 1385,
+          caption: 'Homepage, phone',
+          phone: true
+        },
+        {
+          src: '/images/case-studies/odell-cleveland-services-desktop.webp',
+          alt: 'Odell Cleveland services page on a desktop screen, with the same strategy-session path.',
+          width: 1200,
+          height: 844,
+          caption: 'Services, desktop'
+        },
+        {
+          src: '/images/case-studies/odell-cleveland-contact-form-desktop.webp',
+          alt: 'Odell Cleveland contact form on a desktop screen, the form Schedule a Strategy Session leads to.',
+          width: 1200,
+          height: 844,
+          caption: 'Contact form, desktop'
+        }
+      ],
+      quote: null,
+      quoteAttribution: 'Odell Cleveland, odellcleveland.com'
+    },
+    {
+      id: 'florida-tennis-family',
+      client: 'Florida Tennis Family',
+      location: 'Florida',
+      liveUrl: 'https://www.floridatennisfamily.org/',
+      contactPath: '/contact',
+      result: '10+ club signups.',
+      headline: '10+ club signups.',
+      cardLine: 'The official Florida Section of the American Tennis Association. A public home for clubs, players, and events.',
+      cardImage: {
+        src: '/images/case-studies/florida-tennis-family-home-desktop.webp',
+        alt: 'Florida Tennis Family homepage on a desktop screen, with paths to find a club or register a club.',
+        width: 1200,
+        height: 844
+      },
+      lede: 'Florida Tennis Family needed a redesigned public home for clubs, players, events, and the community. The family approved the direction on the first pitch, and the site was live on a temporary link about two days later. As of December 2026, it has brought in 10+ club signups.',
+      person: 'Florida Tennis Family, the official Florida Section of the American Tennis Association. Live at floridatennisfamily.org.',
+      stats: [
+        { value: '10+', label: 'Club signups' },
+        { value: 'First', label: 'Approved on the first pitch' },
+        { value: '2 days', label: 'To a temporary link' }
+      ],
+      statNote: '10+ club signups as of December 2026, not an exact count. Four design directions went out on Jun 21, 2026, a clickable prototype on Jun 22, and the site was live on a temporary link on Jun 23. It launched publicly at floridatennisfamily.org on Oct 23, 2026.',
+      problemHeading: 'The organization needed one public home.',
+      builtHeading: 'A site for clubs, events, and the community.',
+      beforeAfterHeading: 'A redesign, then one place for clubs and events.',
+      ctaHeading: 'Want a community site that can be approved quickly and go live fast?',
+      ctaText: '',
+      problem: [
+        'Florida Tennis Family is a statewide tennis organization, the official Florida Section of the American Tennis Association. It was established in January 2026 by co-founders James Leggett, Christina Turner, and George Henry.',
+        'The site is a hub for clubs, players, events, a magazine, lessons, volunteering, and club registration. People need one place to find those things and get involved.',
+        'They had a website, but it needed a redesign. The organization needed a public home that could hold clubs, events, and community information in one place.',
+        'The goal was a site that feels like the organization\'s public home, makes events, clubs, registration, and contact easy to find, and can be approved quickly.'
+      ],
+      built: [
+        {
+          heading: 'The site',
+          paragraphs: [
+            'Pages for Clubs, Events, Magazine, Shop, Gallery, Lessons, Register, Volunteer, About, Board, FAQ, Donate, and Contact.',
+            'A club directory with a statewide map. As of Dec 3, 2026, the live site shows 9 member clubs. That is what the directory lists, not a separate count on top of the 10+ club signups.',
+            'An events calendar with registration links. As of Dec 3, 2026, the live site lists 3 upcoming tournaments.',
+            'Calls to action on the first screen to find a club or register a club.',
+            'Four design directions, then a clickable prototype, before build-out. The live site is [floridatennisfamily.org](https://www.floridatennisfamily.org/).'
+          ]
+        },
+        {
+          heading: 'Care',
+          paragraphs: [
+            'Florida Tennis Family is on a Luminate care plan. Care covers hosting, updates, and small edits.'
+          ]
+        },
+        {
+          heading: 'Timeline',
+          timeline: [
+            { when: 'Jun 21, 2026', text: 'Four design directions sent.' },
+            { when: 'Jun 22, 2026', text: 'Clickable prototype sent. The family approved the direction on the first pitch.' },
+            { when: 'Jun 23, 2026', text: 'The site was live on a temporary link, about two days after the first design directions.' },
+            { when: 'Oct 23, 2026', text: 'The site launched publicly at floridatennisfamily.org.' },
+            { when: 'December 2026', text: '10+ club signups so far.' }
+          ]
+        }
+      ],
+      outcome: 'The site is the organization\'s public home. As of December 2026 it has brought in 10+ club signups. Membership sign-ups beyond those clubs, event registrations, and contact counts from the site are not known yet, so they are not claimed.',
+      before: [
+        'They had a website, and it needed a redesign.',
+        'Clubs, events, and community information were not in one public home.',
+        'No approved direction, and no temporary link yet.'
+      ],
+      after: [
+        {
+          src: '/images/case-studies/florida-tennis-family-home-desktop.webp',
+          alt: 'Florida Tennis Family homepage on a desktop screen, with paths to find a club or register a club.',
+          width: 1200,
+          height: 844,
+          caption: 'Homepage, desktop'
+        },
+        {
+          src: '/images/case-studies/florida-tennis-family-home-mobile.webp',
+          alt: 'Florida Tennis Family homepage on a phone.',
+          width: 640,
+          height: 1385,
+          caption: 'Homepage, phone',
+          phone: true
+        },
+        {
+          src: '/images/case-studies/florida-tennis-family-events-desktop.webp',
+          alt: 'Florida Tennis Family events calendar on a desktop screen, with upcoming tournaments and registration links.',
+          width: 1200,
+          height: 844,
+          caption: 'Events calendar, desktop'
+        },
+        {
+          src: '/images/case-studies/florida-tennis-family-clubs-desktop.webp',
+          alt: 'Florida Tennis Family club directory on a desktop screen, with a statewide map and a list of member clubs.',
+          width: 1200,
+          height: 844,
+          caption: 'Club directory, desktop'
+        }
+      ],
+      quote: 'Luminate web design is an outstanding company that truly exemplifies professionalism, organization, and exceptional customer service. Their team is extremely responsive, attentive to questions and requests, and committed to ensuring customer satisfaction. They design my website, and I couldn\'t be happier with the results! Their attention to detail, creativity, and dedication to delivering a quality product made the entire experience a pleasure. I highly recommend luminate web design to anyone looking for a reliable, professional, and talented web design company. I would give them a 10 out of 10 without hesitation.',
+      quoteAttribution: 'Christina Turner, Co-Founder, Florida Tennis Family. Google review.'
+    },
+    {
+      id: 'realistic-impressions',
+      client: 'Realistic Impressions',
+      location: 'Atlanta, GA',
+      liveUrl: 'https://www.realisticimpressions.com/',
+      contactPath: '/contact',
+      result: 'A custom apparel shop site with a working quote request, a work gallery, and a clear path from services to pricing.',
+      headline: 'A custom apparel shop site with a working quote request, a work gallery, and a clear path from services to pricing.',
+      cardLine: 'Atlanta custom apparel print shop. No website before. A quote form, a work gallery, and pricing.',
+      cardImage: {
+        src: '/images/case-studies/realistic-impressions-home-desktop.webp',
+        alt: 'Realistic Impressions homepage on a desktop screen, with Get a Free Quote and See Our Work on the first screen.',
+        width: 1200,
+        height: 844
+      },
+      lede: 'Realistic Impressions had no website before. Customers needed a place to see the work, understand the services, and request a quote. The site launched publicly on Mar 8, 2026. The quote form is working. This study does not claim a quote-submission count.',
+      person: 'Rashad Baker\'s custom apparel print shop. Live at realisticimpressions.com.',
+      stats: [
+        { value: 'Working', label: 'Quote form' },
+        { value: '100', label: 'Desktop Lighthouse performance' },
+        { value: 'Mar 8', label: 'Launched in 2026' }
+      ],
+      statNote: 'The quote form is working as of Dec 3, 2026. A quote-submission count is not confirmed, so it is not claimed. Desktop Lighthouse performance is 100, with accessibility and SEO at 100, from a Dec 2, 2026 run. The site launched publicly on Mar 8, 2026.',
+      problemHeading: 'No website, and no place to request a quote.',
+      builtHeading: 'Services, a work gallery, and a working quote form.',
+      beforeAfterHeading: 'No website, then a shop site with a quote path.',
+      ctaHeading: 'Want a shop site that makes the quote the obvious next step?',
+      ctaText: '',
+      problem: [
+        'Realistic Impressions is a custom apparel print shop in Atlanta. Customers need to see finished work, understand the services, and request a quote for business and workwear, events, teams and schools, or personal brands.',
+        'There was no website. The shop needed a public site with a clear quote path, a place to show the work, and a way to explain services and pricing.',
+        'The goal was a site that shows services and finished work, explains pricing at a high level, and makes it easy to request a quote.'
+      ],
+      built: [
+        {
+          heading: 'The site',
+          paragraphs: [
+            'Pages for Services, Work, Pricing, FAQ, and Quote, plus privacy.',
+            'Sections for business and workwear, events, teams and schools, and personal brands.',
+            'A work gallery of printed pieces for real clients, events, and ideas, organized by those categories.',
+            'A "Get a Quote" call to action, also written "Get a Free Quote," sits in the header and on the first screen of the home page.',
+            'The quote form asks for name, email, project type, quantity, timeline, and details. It is working as of Dec 3, 2026. The live site is [realisticimpressions.com](https://www.realisticimpressions.com/).'
+          ]
+        },
+        {
+          heading: 'Care',
+          paragraphs: [
+            'Realistic Impressions is on a Luminate care plan, the longest-running care subscription on file. Care covers hosting, updates, and small edits.'
+          ]
+        },
+        {
+          heading: 'Timeline',
+          timeline: [
+            { when: 'Mar 8, 2026', text: 'The site launched publicly at realisticimpressions.com.' },
+            { when: 'Nov 29, 2026', text: 'The quote form went live in production.' },
+            { when: 'Dec 2, 2026', text: 'Lighthouse run: desktop performance 100, with accessibility and SEO at 100.' },
+            { when: 'Dec 3, 2026', text: 'The quote form is working.' }
+          ]
+        }
+      ],
+      outcome: 'Customers can see the services and the work, read pricing at a high level, and request a quote.',
+      before: [
+        'No website.',
+        'No public place to see the work or the services.',
+        'No quote form.'
+      ],
+      after: [
+        {
+          src: '/images/case-studies/realistic-impressions-home-desktop.webp',
+          alt: 'Realistic Impressions homepage on a desktop screen, with Get a Free Quote and See Our Work on the first screen.',
+          width: 1200,
+          height: 844,
+          caption: 'Homepage, desktop'
+        },
+        {
+          src: '/images/case-studies/realistic-impressions-home-mobile.webp',
+          alt: 'Realistic Impressions homepage on a phone.',
+          width: 640,
+          height: 1385,
+          caption: 'Homepage, phone',
+          phone: true
+        },
+        {
+          src: '/images/case-studies/realistic-impressions-work-desktop.webp',
+          alt: 'Realistic Impressions Our Work gallery on a desktop screen, organized by business and workwear, schools and teams, events, and personal brands.',
+          width: 1200,
+          height: 844,
+          caption: 'Our Work, desktop'
+        },
+        {
+          src: '/images/case-studies/realistic-impressions-quote-desktop.webp',
+          alt: 'Realistic Impressions Get a Quote page on a desktop screen, with the quote request form.',
+          width: 1200,
+          height: 844,
+          caption: 'Quote form, desktop'
+        }
+      ],
+      quote: 'This was the easiest website-creation experience I have ever had. I appreciate how quickly it provides results and how accurately it responds to my requests.',
+      quoteAttribution: 'Rashad Baker, Realistic Impressions. Google review.'
     }
   ];
 

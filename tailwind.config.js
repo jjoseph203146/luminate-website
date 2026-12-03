@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./index.html', './404.html', './contact/index.html', './web-design-augusta-ga/index.html', './contractor-website-design-augusta-ga/index.html', './portfolio/index.html', './pricing/index.html', './privacy/index.html', './terms/index.html', './case-studies/index.html', './case-studies/j15-tennis-academy/index.html', './case-studies/mondi-outdoor-services/index.html', './case-studies/there-is-hope-ministries/index.html'],
+  content: ['./index.html', './404.html', './contact/index.html', './web-design-augusta-ga/index.html', './contractor-website-design-augusta-ga/index.html', './portfolio/index.html', './pricing/index.html', './privacy/index.html', './terms/index.html', './case-studies/index.html', './case-studies/j15-tennis-academy/index.html', './case-studies/mondi-outdoor-services/index.html', './case-studies/there-is-hope-ministries/index.html', './case-studies/odell-cleveland/index.html', './case-studies/florida-tennis-family/index.html', './case-studies/realistic-impressions/index.html'],
   theme: {
     extend: {
       colors: {
