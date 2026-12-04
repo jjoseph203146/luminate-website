@@ -428,6 +428,8 @@
       if(res.ok && data.ok){
         form.classList.add('hidden');
         document.getElementById('contactThanks').classList.remove('hidden');
+        // Only a real /api/contact success. Invalid fields return earlier; failures stay in the else branch.
+        if(window.luminateTrack) window.luminateTrack('generate_lead', {form_name:'contact', page_location:location.href});
       } else {
         if(String(data.error || '').indexOf('token_') === 0){ formToken = null; }
         btn.disabled = false;

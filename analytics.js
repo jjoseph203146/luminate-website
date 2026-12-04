@@ -11,7 +11,12 @@
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
-  window.gtag('config', MEASUREMENT_ID);
+  // ?debug_mode=1 sends hits to GA4 DebugView. The normal config stays unchanged.
+  if (new URLSearchParams(location.search).get('debug_mode') === '1') {
+    window.gtag('config', MEASUREMENT_ID, { debug_mode: true });
+  } else {
+    window.gtag('config', MEASUREMENT_ID);
+  }
 
   var loaded = false;
   function load() {
@@ -28,6 +33,28 @@
   window.addEventListener('pointerdown', load, true);
   window.addEventListener('keydown', load, true);
   window.addEventListener('load', function () { setTimeout(load, 10000); });
+
+  // GA4 events. No-ops unless this snippet defined window.gtag. Never send form contents.
+  // Same shape as the Faith Care prayer form: success-only leads, plus tel/mailto clicks.
+  function track(name, params) {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', name, params);
+  }
+  window.luminateTrack = track;
+
+  function linkUrl(href) {
+    var q = href.indexOf('?');
+    return q < 0 ? href : href.slice(0, q);
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    var a = el && el.closest && el.closest('a[href]');
+    if (!a || !a.href) return;
+    var href = a.href;
+    var eventName = href.indexOf('tel:') === 0 ? 'click_to_call' : (href.indexOf('mailto:') === 0 ? 'click_email' : '');
+    if (!eventName) return;
+    track(eventName, { link_url: linkUrl(href), page_location: location.href });
+  });
 })();
 
 /* Italic Playfair is only used below the fold. It loads after the window
