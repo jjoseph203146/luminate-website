@@ -915,6 +915,7 @@
     var hero = document.getElementById('case-hero');
     var body = document.getElementById('case-body');
     if (hero && body) {
+      hero.textContent = ''; // remove the static H1 served for crawlers; the rendered hero replaces it
       Array.prototype.slice.call(studyRoot.querySelectorAll(':scope > .cs-hero-bit')).forEach(function (node) {
         hero.appendChild(node);
       });
