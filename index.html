@@ -131,6 +131,11 @@
   .track-wide{letter-spacing:.22em}
   .serif{font-family:'Playfair Display','Playfair Fallback',Georgia,serif}
   /* Wide screens: let the hero use the extra width (and scale its type) instead of leaving large empty margins */
+  /* Homepage nav: the compact link spacing in styles.css is only needed on narrow laptops; give the links room on wider screens */
+  @media (min-width:1280px){.hero-wrap nav > div.hidden.lg\:flex{gap:18px;padding-left:22px;padding-right:22px}}
+  @media (min-width:1440px){.hero-wrap nav > div.hidden.lg\:flex{gap:28px;padding-left:32px;padding-right:32px}}
+  @media (min-width:1920px){.hero-wrap nav > div.hidden.lg\:flex{gap:40px;padding-left:44px;padding-right:44px}}
+  @media (min-width:1280px){.hero-wrap .navlink{font-size:15px}}
   @media (min-width:1360px){.hero-wrap{max-width:1320px}.hero-img{margin-right:0!important}}
   @media (min-width:1600px){.hero-wrap{max-width:1560px}.hero-h1{font-size:56px}.hero-sub{font-size:30px;max-width:620px}.hero-copy{font-size:19px;max-width:620px}}
   @media (min-width:1920px){.hero-wrap{max-width:1800px}.hero-h1{font-size:66px}.hero-sub{font-size:34px;max-width:700px}.hero-copy{font-size:21px;max-width:700px}}
