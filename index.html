@@ -130,6 +130,11 @@
   .track-tight{letter-spacing:-.02em}
   .track-wide{letter-spacing:.22em}
   .serif{font-family:'Playfair Display','Playfair Fallback',Georgia,serif}
+  /* Wide screens: let the hero use the extra width (and scale its type) instead of leaving large empty margins */
+  @media (min-width:1360px){.hero-wrap{max-width:1320px}.hero-img{margin-right:0!important}}
+  @media (min-width:1600px){.hero-wrap{max-width:1560px}.hero-h1{font-size:56px}.hero-sub{font-size:30px;max-width:620px}.hero-copy{font-size:19px;max-width:620px}}
+  @media (min-width:1920px){.hero-wrap{max-width:1800px}.hero-h1{font-size:66px}.hero-sub{font-size:34px;max-width:700px}.hero-copy{font-size:21px;max-width:700px}}
+  @media (min-width:2400px){.hero-wrap{max-width:2080px}.hero-h1{font-size:76px}.hero-sub{font-size:38px;max-width:780px}.hero-copy{font-size:23px;max-width:780px}}
   .hairline{border-color:rgba(196,209,226,.10)}
   /* grain */
   .grain::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.04;mix-blend-mode:soft-light;
@@ -207,7 +212,7 @@
 <!-- ============ HERO (with nav) ============ -->
 <section class="hero-bg relative overflow-hidden text-ink">
 
-  <div class="relative max-w-[1180px] mx-auto px-6">
+  <div class="relative max-w-[1180px] mx-auto px-6 hero-wrap">
     <!-- nav -->
     <nav class="flex items-center justify-between py-6">
       <a href="#top" class="brand-lockup" aria-label="Luminate">
@@ -249,10 +254,10 @@
     <div id="top" class="relative pt-6 lg:pt-10 pb-14 lg:pb-24 grid gap-12 lg:gap-14 lg:grid-cols-[45fr_55fr] xl:grid-cols-[42fr_58fr] lg:items-center">
       <div class="min-w-0">
         <p class="track-wide text-[12px] text-dim2 font-600 mb-5">WEB DESIGN &amp; DEVELOPMENT<span class="hidden sm:inline"> · </span><br class="sm:hidden">AUGUSTA,&nbsp;GA</p>
-        <h1 class="serif text-[32px] sm:text-[40px] lg:text-[46px] font-700 leading-[1.08] track-tight text-balance">Professional Web Design Services in Augusta, GA</h1>
-        <p class="serif text-[20px] sm:text-[26px] font-600 leading-[1.1] text-accent mt-4 max-w-[540px] text-balance">Your Business Deserves a Website That Works as Hard as You Do</p>
-        <p class="text-[16px] lg:text-[17px] text-dim leading-relaxed mt-6 max-w-[540px]">We design and develop high-performing websites for contractors and established service businesses. Luminate provides professional web design services across Augusta and the CSRA.</p><p class="text-[16px] lg:text-[17px] text-dim leading-relaxed mt-3 max-w-[540px]">Showcase your best work, build trust with potential customers, and make it easy for them to call, book, or request an estimate.</p>
-        <p class="text-[16px] lg:text-[17px] text-dim leading-relaxed mt-3 max-w-[540px]">Custom-built. Professionally managed. Designed to grow with you.</p>
+        <h1 class="hero-h1 serif text-[32px] sm:text-[40px] lg:text-[46px] font-700 leading-[1.08] track-tight text-balance">Professional Web Design Services in Augusta, GA</h1>
+        <p class="hero-sub serif text-[20px] sm:text-[26px] font-600 leading-[1.1] text-accent mt-4 max-w-[540px] text-balance">Your Business Deserves a Website That Works as Hard as You Do</p>
+        <p class="hero-copy text-[16px] lg:text-[17px] text-dim leading-relaxed mt-6 max-w-[540px]">We design and develop high-performing websites for contractors and established service businesses. Luminate provides professional web design services across Augusta and the CSRA.</p><p class="hero-copy text-[16px] lg:text-[17px] text-dim leading-relaxed mt-3 max-w-[540px]">Showcase your best work, build trust with potential customers, and make it easy for them to call, book, or request an estimate.</p>
+        <p class="hero-copy text-[16px] lg:text-[17px] text-dim leading-relaxed mt-3 max-w-[540px]">Custom-built. Professionally managed. Designed to grow with you.</p>
         <div class="flex flex-wrap gap-3 mt-8">
           <a href="#connect" class="btn btn-primary">Start Your Project</a>
           <a href="#work" class="btn btn-ghost">View Our Work</a>
@@ -265,7 +270,7 @@
         </ul>
       </div>
 
-      <div class="min-w-0 xl:-mr-[clamp(0px,calc((100vw-1180px)/2),140px)]">
+      <div class="hero-img min-w-0 xl:-mr-[clamp(0px,calc((100vw-1180px)/2),140px)]">
         <div class="w-full rounded-2xl overflow-hidden bg-navy border hairline shadow-[0_30px_80px_-40px_rgba(0,0,0,.7)]">
           <img src="images/hero-mockups-640.webp" srcset="images/hero-mockups-640.webp 640w, images/hero-mockups-800.webp 800w, images/hero-mockups-1200.webp 1200w, images/hero-mockups-1600.webp 1600w" sizes="(min-width: 1280px) 720px, (min-width: 1024px) 46vw, calc(100vw - 48px)" width="1672" height="941" alt="Custom website design mockups shown on a laptop, a desktop browser, and a phone" fetchpriority="high" decoding="sync" class="block w-full h-auto">
         </div>
