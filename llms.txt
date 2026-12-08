@@ -1,5 +1,6 @@
 # Luminate
 
+> Luminate does web design and custom business software in Augusta, GA.
 > Luminate builds the website-to-business system: a web design and custom software company based in Augusta, Georgia, serving businesses, ministries, and nonprofits across the CSRA (Central Savannah River Area). One founder handles each project start to finish — design, build, hosting, and ongoing management.
 
 ## Services
@@ -37,4 +38,7 @@
 
 ## Contact
 
-Email: jacob@luminatewebdesign.com · Service area: Augusta, GA and the CSRA
+Email: jacob@luminatewebdesign.com
+Phone: (762) 227-9287
+Address: Abib Auto Sales, 1902 Lumpkin Road, Augusta, GA 30906
+Service area: Augusta, GA and the CSRA

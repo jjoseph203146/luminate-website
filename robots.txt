@@ -1,15 +1,7 @@
+# Public pages are open to search and answer engines.
+# /test-store and /api/ are not site content.
+
 User-agent: *
-User-agent: GPTBot
-User-agent: OAI-SearchBot
-User-agent: ChatGPT-User
-User-agent: ClaudeBot
-User-agent: Claude-Web
-User-agent: anthropic-ai
-User-agent: PerplexityBot
-User-agent: Google-Extended
-User-agent: Applebot-Extended
-User-agent: CCBot
-User-agent: Bingbot
 Allow: /
 Disallow: /test-store
 Disallow: /api/
