@@ -2,6 +2,36 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/web-design-augusta-ga",
+      "destination": "/",
+      "statusCode": 308
+    },
+    {
+      "source": "/web-design-augusta-ga/",
+      "destination": "/",
+      "statusCode": 308
+    },
+    {
+      "source": "/web-design-augusta-ga/index.html",
+      "destination": "/",
+      "statusCode": 308
+    },
+    {
+      "source": "/contractor-website-design-augusta-ga",
+      "destination": "/websites-starting-at-750",
+      "statusCode": 308
+    },
+    {
+      "source": "/contractor-website-design-augusta-ga/",
+      "destination": "/websites-starting-at-750",
+      "statusCode": 308
+    },
+    {
+      "source": "/contractor-website-design-augusta-ga/index.html",
+      "destination": "/websites-starting-at-750",
+      "statusCode": 308
+    },
+    {
       "source": "/:path+/",
       "destination": "/:path+",
       "permanent": true
@@ -34,13 +64,23 @@
       "permanent": true
     },
     {
-      "source": "/web-design-augusta-ga/index.html",
-      "destination": "/web-design-augusta-ga",
+      "source": "/websites-starting-at-750/index.html",
+      "destination": "/websites-starting-at-750",
       "permanent": true
     },
     {
-      "source": "/contractor-website-design-augusta-ga/index.html",
-      "destination": "/contractor-website-design-augusta-ga",
+      "source": "/website-redesign/index.html",
+      "destination": "/website-redesign",
+      "permanent": true
+    },
+    {
+      "source": "/website-care/index.html",
+      "destination": "/website-care",
+      "permanent": true
+    },
+    {
+      "source": "/custom-web-apps/index.html",
+      "destination": "/custom-web-apps",
       "permanent": true
     },
     {
@@ -153,12 +193,20 @@
       "destination": "/contact/index.html"
     },
     {
-      "source": "/web-design-augusta-ga",
-      "destination": "/web-design-augusta-ga/index.html"
+      "source": "/websites-starting-at-750",
+      "destination": "/websites-starting-at-750/index.html"
     },
     {
-      "source": "/contractor-website-design-augusta-ga",
-      "destination": "/contractor-website-design-augusta-ga/index.html"
+      "source": "/website-redesign",
+      "destination": "/website-redesign/index.html"
+    },
+    {
+      "source": "/website-care",
+      "destination": "/website-care/index.html"
+    },
+    {
+      "source": "/custom-web-apps",
+      "destination": "/custom-web-apps/index.html"
     },
     {
       "source": "/portfolio",

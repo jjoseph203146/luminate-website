@@ -20,7 +20,7 @@
 <meta property="og:image" content="https://luminatewebdesign.com/brand_assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Luminate Web Design, Augusta, GA">
+<meta property="og:image:alt" content="Luminate Web Design & Development">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mondi Outdoor Services Case Study | Luminate">
 <meta name="twitter:description" content="15+ quote requests since launch. A case study for Mondi Outdoor Services in Athens and Augusta, GA.">
@@ -36,7 +36,7 @@
       ],
       "@id": "https://luminatewebdesign.com/#business",
       "name": "Luminate Web Design & Development LLC",
-      "description": "Luminate does web design and custom business software in Augusta, GA. A written quote comes before any work begins.",
+      "description": "Luminate does web design and custom business software for small businesses nationwide. A written quote comes before any work begins.",
       "url": "https://luminatewebdesign.com/",
       "email": "jacob@luminatewebdesign.com",
       "image": "https://luminatewebdesign.com/brand_assets/og-image.png",
@@ -53,68 +53,10 @@
         "postalCode": "30906",
         "addressCountry": "US"
       },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Augusta",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "Georgia"
-          }
-        },
-        {
-          "@type": "City",
-          "name": "Evans",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "Georgia"
-          }
-        },
-        {
-          "@type": "City",
-          "name": "Aiken",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "South Carolina"
-          }
-        },
-        {
-          "@type": "City",
-          "name": "Martinez",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "Georgia"
-          }
-        },
-        {
-          "@type": "City",
-          "name": "Grovetown",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "Georgia"
-          }
-        },
-        {
-          "@type": "City",
-          "name": "Hephzibah",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "Georgia"
-          }
-        },
-        {
-          "@type": "City",
-          "name": "North Augusta",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "South Carolina"
-          }
-        },
-        {
-          "@type": "Place",
-          "name": "Central Savannah River Area (CSRA)"
-        }
-      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
       "sameAs": [
         "https://share.google/YPZ91qFWETEduxa2O",
         "https://www.google.com/search?kgmid=/g/11npvjk487",
@@ -242,7 +184,8 @@
 <section class="hero-bg relative overflow-hidden text-ink">
   <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
   <div class="relative max-w-[1180px] mx-auto px-6">
-    <nav class="flex items-center justify-between py-6" aria-label="Main">
+    <nav class="py-6" aria-label="Main">
+      <div class="flex items-center justify-between">
       <a href="/" class="brand-lockup" aria-label="Luminate">
         <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="Luminate logo" width="46" height="46">
         <span class="brand-words">
@@ -263,8 +206,21 @@
         <a href="/?service=website#connect" class="btn btn-primary !py-2 !px-6 hidden sm:inline-flex">Start your project</a>
         <button id="mobileMenuBtn" class="lg:hidden w-[42px] h-[42px] rounded-xl border hairline bg-white/5 text-ink text-[17px] flex items-center justify-center" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">&#9776;</button>
       </div>
+    
+    </div>
+    <div class="offer-nav flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
+      <a class="navlink" href="/websites-starting-at-750">Websites from $750</a>
+      <a class="navlink" href="/website-redesign">Website Redesign</a>
+      <a class="navlink" href="/website-care">Website Care</a>
+      <a class="navlink" href="/custom-web-apps">Custom Apps</a>
+    </div>
+
     </nav>
     <div id="mobileMenu" class="hidden lg:!hidden rounded-2xl border hairline bg-navy2/95 backdrop-blur mb-6 overflow-hidden">
+      <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/websites-starting-at-750">Websites from $750</a>
+      <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/website-redesign">Website Redesign</a>
+      <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/website-care">Website Care</a>
+      <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/custom-web-apps">Custom Apps</a>
       <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/">Home</a>
       <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/#services">Services</a>
       <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/portfolio">Work</a>
@@ -299,9 +255,10 @@
       <div>
         <h2 class="text-[13px] font-700 mb-4 text-ink">Services</h2>
         <ul class="space-y-3 text-[13px] text-dim2">
-          <li><a href="/web-design-augusta-ga" class="hover:text-ink transition-colors">Custom Web Development</a></li>
-          <li><a href="/contractor-website-design-augusta-ga" class="hover:text-ink transition-colors">Contractor Websites</a></li>
-          <li><a href="/#services" class="hover:text-ink transition-colors">Custom Software</a></li>
+          <li><a href="/websites-starting-at-750" class="hover:text-ink transition-colors">Websites from $750</a></li>
+          <li><a href="/website-redesign" class="hover:text-ink transition-colors">Website Redesign</a></li>
+          <li><a href="/website-care" class="hover:text-ink transition-colors">Website Care</a></li>
+          <li><a href="/custom-web-apps" class="hover:text-ink transition-colors">Custom Apps</a></li>
           <li><a href="/portfolio" class="hover:text-ink transition-colors">Our Work</a></li>
           <li><a href="/pricing" class="hover:text-ink transition-colors">Pricing</a></li>
         </ul>
@@ -320,7 +277,7 @@
         <ul class="space-y-3 text-[13px] text-dim2">
           <li><a href="tel:7622279287" class="hover:text-ink transition-colors">(762) 227-9287</a></li><li>Abib Auto Sales, 1902 Lumpkin Road, Augusta, GA 30906</li><li><a href="mailto:jacob@luminatewebdesign.com" class="hover:text-ink transition-colors">jacob@luminatewebdesign.com</a></li><li><a href="https://share.google/eRrthGSO0IWQ7DkuU" target="_blank" rel="noopener" class="hover:text-ink transition-colors">Reviews on Google</a></li>
           <li><a href="https://www.instagram.com/luminatewebdesign/" class="hover:text-ink transition-colors" target="_blank" rel="noopener noreferrer" aria-label="Luminate Web Design on Instagram">Instagram</a></li>
-          <li>Augusta &amp; the CSRA</li>
+          <li>Located in Augusta, GA</li>
         </ul>
       </div>
     </div>
@@ -330,7 +287,6 @@
     <div class="flex flex-col sm:flex-row justify-between items-center gap-4 border-t hairline pt-6">
       <span class="text-[12px] text-dim2">© 2026 Luminate Web Design &amp; Development LLC</span>
       <span class="flex items-center gap-4 text-[12px] text-dim2"><a class="legal-link" href="/privacy">Privacy</a><a class="legal-link" href="/terms">Terms</a></span>
-      <span class="text-[12px] text-dim2">Built in Augusta, Georgia</span>
     </div>
   </div>
 </footer>
