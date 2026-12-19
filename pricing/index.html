@@ -314,15 +314,18 @@
       linear-gradient(105deg, rgba(232,226,212,.08), transparent 40%),
       repeating-linear-gradient(100deg, rgba(196,209,226,.06) 0 2px, transparent 2px 26px)}
   :where(.btn){display:inline-flex}
-  .btn{align-items:center;justify-content:center;gap:.5rem;border-radius:999px;font-weight:600;font-size:14px;
-    padding:12px 26px;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s cubic-bezier(.2,.7,.2,1),background-color .25s,color .25s,border-color .25s;cursor:pointer;border:1px solid transparent}
-  .btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(232,226,212,.45)}
-  .btn-primary{background:#E8E2D4;color:#0D1B2E;box-shadow:0 12px 30px -16px rgba(232,226,212,.5)}
-  .btn-primary:hover{background:#F3EEE3;transform:translateY(-2px);box-shadow:0 18px 40px -16px rgba(232,226,212,.6)}
-  .btn-primary:active{transform:translateY(0)}
-  .btn-ghost{background:rgba(244,247,251,.02);color:#F4F7FB;border-color:rgba(196,209,226,.22)}
-  .btn-ghost:hover{border-color:rgba(232,226,212,.55);background:rgba(232,226,212,.06);transform:translateY(-2px)}
+  .btn{align-items:center;justify-content:center;gap:.55rem;border-radius:999px;font-weight:700;font-size:16px;line-height:1.2;
+    min-height:52px;padding:15px 28px;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s cubic-bezier(.2,.7,.2,1),background-color .25s,color .25s,border-color .25s;cursor:pointer;border:1px solid transparent;text-align:center}
+  .btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(13,27,46,.92),0 0 0 6px rgba(232,226,212,.78)}
+  .btn-primary{background:#E8E2D4;color:#0D1B2E;box-shadow:0 16px 36px -14px rgba(232,226,212,.78),0 0 0 1px rgba(243,238,227,.4)}
+  .btn-primary:hover{background:#F3EEE3;transform:translateY(-2px);box-shadow:0 22px 46px -14px rgba(232,226,212,.9),0 0 0 1px rgba(243,238,227,.6)}
+  .btn-primary:active{transform:translateY(0);box-shadow:0 8px 20px -12px rgba(232,226,212,.55)}
+  .btn-ghost{background:rgba(232,226,212,.1);color:#F4F7FB;border-color:rgba(232,226,212,.48);box-shadow:0 12px 28px -18px rgba(0,0,0,.6)}
+  .btn-ghost:hover{border-color:rgba(232,226,212,.85);background:rgba(232,226,212,.16);transform:translateY(-2px);color:#F4F7FB}
   .btn-ghost:active{transform:translateY(0)}
+  .btn-lg{min-height:58px;padding:17px 32px;font-size:17px}
+  .btn-nav{min-height:46px;padding:11px 20px;font-size:15px}
+  @media (max-width:639px){.btn-stack{width:100%}}
   .navlink{font-size:14px;color:rgba(196,209,226,.85);transition:color .25s}
   .navlink:hover{color:#F4F7FB}
   .navlink:focus-visible,.textlink:focus-visible,.legal-link:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(232,226,212,.45);border-radius:6px}
@@ -375,13 +378,13 @@
         <a class="navlink" href="/#about">About</a>
       </div>
       <div class="flex items-center gap-3">
-        <a href="https://billing.stripe.com/p/login/4gM00lbnqbFr9pbfkXgbm00" target="_blank" rel="noopener" class="btn btn-ghost !py-2 !px-5 !text-[13px] hidden lg:inline-flex">Manage Subscription</a>
-        <a href="/?service=website#connect" class="btn btn-primary !py-2 !px-6 hidden sm:inline-flex">Start your project</a>
+        <a href="https://billing.stripe.com/p/login/4gM00lbnqbFr9pbfkXgbm00" target="_blank" rel="noopener" class="btn btn-ghost btn-nav hidden lg:inline-flex">Manage Subscription</a>
+        <a href="/?service=website#connect" class="btn btn-primary btn-nav hidden sm:inline-flex">Start your project</a>
         <button id="mobileMenuBtn" class="lg:hidden w-[42px] h-[42px] rounded-xl border hairline bg-white/5 text-ink text-[17px] flex items-center justify-center" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">&#9776;</button>
       </div>
     
     </div>
-    <div class="offer-nav flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
+    <div class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
       <a class="navlink" href="/websites-starting-at-750">Websites from $750</a>
       <a class="navlink" href="/website-redesign">Website Redesign</a>
       <a class="navlink" href="/website-care">Website Care</a>
@@ -402,16 +405,19 @@
       <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/case-studies">Case Studies</a>
       <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="/#about">About</a>
       <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="https://billing.stripe.com/p/login/4gM00lbnqbFr9pbfkXgbm00" target="_blank" rel="noopener">Manage Subscription</a>
-      <div class="p-4"><a href="/?service=website#connect" class="btn btn-primary w-full">Start your project</a></div>
+      <div class="p-4 grid gap-3">
+        <a href="/?service=website#connect" class="btn btn-primary w-full">Start your project</a>
+        <a href="#packages" class="btn btn-ghost w-full">See packages</a>
+      </div>
     </div>
 
-    <div class="pt-6 lg:pt-14 pb-14 lg:pb-20">
-      <p class="track-wide text-[12px] text-dim2 font-600 mb-5">INVESTMENT</p>
-      <h1 class="serif text-[36px] sm:text-[50px] lg:text-[62px] font-700 leading-[1.06] track-tight text-balance max-w-[820px]">Simple packages, honest pricing.</h1>
-      <p class="text-[16px] lg:text-[17px] text-dim leading-relaxed mt-6 max-w-[640px]">One-time setup to get your website live, with monthly Website Care to keep it running smoothly. Every project starts with a conversation, and your final scope and pricing are quoted upfront.</p>
-      <div class="flex flex-wrap gap-3 mt-8">
-        <a href="/?service=website#connect" class="btn btn-primary">Start your project</a>
-        <a href="#website-care" class="btn btn-ghost">Compare care plans</a>
+    <div class="pt-4 lg:pt-14 pb-10 lg:pb-20">
+      <p class="inline-flex items-center rounded-full border border-accent/40 bg-[rgba(232,226,212,.10)] px-3.5 py-2 text-[11px] sm:text-[12px] font-700 track-wide text-accent mb-4">CUSTOM WEBSITES STARTING AT $750</p>
+      <h1 class="serif text-[30px] sm:text-[46px] lg:text-[54px] font-700 leading-[1.08] track-tight text-balance max-w-[820px]">Simple packages, honest pricing.</h1>
+      <p class="text-[16px] lg:text-[17px] text-dim leading-relaxed mt-4 max-w-[640px]">Launch $750+. Growth $1,500+. Custom Systems $3,500+. Care $35, $50, or $99 a month. Written quote first.</p>
+      <div class="flex flex-col sm:flex-row flex-wrap gap-3 mt-6">
+        <a href="/?service=website#connect" class="btn btn-primary btn-lg btn-stack">Start Your Project</a>
+        <a href="#packages" class="btn btn-ghost btn-lg btn-stack">See packages</a>
       </div>
     </div>
   </div>
@@ -427,6 +433,7 @@
 
     <div class="grid lg:grid-cols-3 gap-5" data-reveal>
       <article id="launch" class="surface rounded-2xl p-8 flex flex-col h-full" aria-label="Launch website package">
+        <div class="text-[11px] track-wide text-accent font-700 mb-3">STARTING POINT</div>
         <h2 class="text-[13px] track-wide font-700 text-ink uppercase">Launch</h2>
         <div class="serif text-[34px] font-700 text-ink mt-3">$750<span class="text-[18px] text-dim2">+</span></div>
         <div class="text-[12px] text-dim2 mb-4">starting at</div>
@@ -440,7 +447,7 @@
           <li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none" aria-hidden="true">✓</span>Launch in ~1–2 weeks</li>
         </ul>
         <div class="mt-5 mb-5 text-[12px] text-dim2">Website care starts at <span class="text-accent">$35/month</span>. <a href="#website-care" class="inline-block whitespace-nowrap text-accent underline decoration-[rgba(232,226,212,.35)] underline-offset-4 hover:decoration-accent">Compare care plans</a></div>
-        <a href="/?service=website#connect" class="btn btn-ghost w-full">Get started</a>
+        <a href="/?service=website#connect" class="btn btn-primary w-full">Get started</a>
       </article>
 
       <article id="growth" class="floating ring-1 ring-accent/40 rounded-2xl p-8 flex flex-col h-full" aria-label="Growth website package">
@@ -487,7 +494,7 @@
           <div class="serif text-[34px] font-700 text-ink mt-2 leading-none">$350</div>
           <p class="text-[13px] text-dim2 mt-3 leading-relaxed">For individuals and unestablished side hustles.</p>
           <p class="text-[12px] text-dim2 mt-2 leading-relaxed">Up to 3 template pages, 1 revision round, paid in full, and $35/month Essential care is required. Business websites start with Launch.</p>
-          <a href="/?service=personal#connect" class="btn btn-ghost !py-2.5 !px-6 !text-[13px] mt-5">Start a personal site</a>
+          <a href="/?service=personal#connect" class="btn btn-ghost mt-5">Start a personal site</a>
         </div>
         <div class="flex-1 grid sm:grid-cols-2 gap-x-6 gap-y-4">
           <div>
@@ -596,7 +603,7 @@
     </div>
 
     <div class="mt-8" data-reveal>
-      <a href="/?service=care#connect" class="btn btn-primary">Ask about Website Care</a>
+      <a href="/?service=care#connect" class="btn btn-primary btn-lg">Ask about Website Care</a>
     </div>
   </div>
 </section>
@@ -607,7 +614,7 @@
       <div class="track-wide text-[12px] text-dim2 font-600 mb-4">FAQ</div>
       <h2 id="faq-heading" class="serif text-[30px] sm:text-[36px] font-600 track-tight leading-tight">A few things owners ask before they start.</h2>
       <p class="text-[14px] text-dim2 mt-4 max-w-[340px]">Packages, care, timing, and who the work is for. The project form is the best next step.</p>
-      <a href="/?service=website#connect" class="btn btn-primary mt-6">Start your project</a>
+      <a href="/?service=website#connect" class="btn btn-primary btn-lg mt-6">Start your project</a>
     </div>
     <div data-reveal>
       <details class="faq-item rounded-xl mb-3 overflow-hidden border surface" open>
@@ -678,7 +685,7 @@
         <p class="text-[15px] text-dim leading-relaxed mt-4 max-w-[520px]">Tell us a bit about your business so we come to the conversation prepared.</p><p class="text-[15px] text-dim leading-relaxed mt-4 max-w-[520px]">We'll get back to you within one business day.</p><p class="text-[15px] text-dim leading-relaxed mt-4 max-w-[520px]">Every project starts with a conversation, and your final scope and pricing are quoted upfront.</p>
       </div>
       <div class="flex flex-col gap-4 lg:items-end">
-        <a href="/?service=website#connect" class="btn btn-primary w-full sm:w-auto">Start your project</a>
+        <a href="/?service=website#connect" class="btn btn-primary btn-lg w-full sm:w-auto">Start your project</a>
         <p class="text-[13px] text-dim2 lg:text-right">Or email <a href="mailto:jacob@luminatewebdesign.com" class="textlink">jacob@luminatewebdesign.com</a>.</p>
       </div>
     </div>

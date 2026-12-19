@@ -161,15 +161,18 @@
       linear-gradient(105deg, rgba(232,226,212,.08), transparent 40%),
       repeating-linear-gradient(100deg, rgba(196,209,226,.06) 0 2px, transparent 2px 26px)}
   :where(.btn){display:inline-flex}
-  .btn{align-items:center;justify-content:center;gap:.5rem;border-radius:999px;font-weight:600;font-size:14px;
-    padding:12px 26px;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s cubic-bezier(.2,.7,.2,1),background-color .25s,color .25s,border-color .25s;cursor:pointer;border:1px solid transparent}
-  .btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(232,226,212,.45)}
-  .btn-primary{background:#E8E2D4;color:#0D1B2E;box-shadow:0 12px 30px -16px rgba(232,226,212,.5)}
-  .btn-primary:hover{background:#F3EEE3;transform:translateY(-2px);box-shadow:0 18px 40px -16px rgba(232,226,212,.6)}
-  .btn-primary:active{transform:translateY(0)}
-  .btn-ghost{background:rgba(244,247,251,.02);color:#F4F7FB;border-color:rgba(196,209,226,.22)}
-  .btn-ghost:hover{border-color:rgba(232,226,212,.55);background:rgba(232,226,212,.06);transform:translateY(-2px)}
+  .btn{align-items:center;justify-content:center;gap:.55rem;border-radius:999px;font-weight:700;font-size:16px;line-height:1.2;
+    min-height:52px;padding:15px 28px;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s cubic-bezier(.2,.7,.2,1),background-color .25s,color .25s,border-color .25s;cursor:pointer;border:1px solid transparent;text-align:center}
+  .btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(13,27,46,.92),0 0 0 6px rgba(232,226,212,.78)}
+  .btn-primary{background:#E8E2D4;color:#0D1B2E;box-shadow:0 16px 36px -14px rgba(232,226,212,.78),0 0 0 1px rgba(243,238,227,.4)}
+  .btn-primary:hover{background:#F3EEE3;transform:translateY(-2px);box-shadow:0 22px 46px -14px rgba(232,226,212,.9),0 0 0 1px rgba(243,238,227,.6)}
+  .btn-primary:active{transform:translateY(0);box-shadow:0 8px 20px -12px rgba(232,226,212,.55)}
+  .btn-ghost{background:rgba(232,226,212,.1);color:#F4F7FB;border-color:rgba(232,226,212,.48);box-shadow:0 12px 28px -18px rgba(0,0,0,.6)}
+  .btn-ghost:hover{border-color:rgba(232,226,212,.85);background:rgba(232,226,212,.16);transform:translateY(-2px);color:#F4F7FB}
   .btn-ghost:active{transform:translateY(0)}
+  .btn-lg{min-height:58px;padding:17px 32px;font-size:17px}
+  .btn-nav{min-height:46px;padding:11px 20px;font-size:15px}
+  @media (max-width:639px){.btn-stack{width:100%}}
   .navlink{font-size:14px;color:rgba(196,209,226,.85);transition:color .25s}
   .navlink:hover{color:#F4F7FB}
   .navlink:focus-visible,.textlink:focus-visible,.legal-link:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(232,226,212,.45);border-radius:6px}
@@ -220,13 +223,13 @@
         <a class="navlink" href="/#about">About</a>
       </div>
       <div class="flex items-center gap-3">
-        <a href="https://billing.stripe.com/p/login/4gM00lbnqbFr9pbfkXgbm00" target="_blank" rel="noopener" class="btn btn-ghost !py-2 !px-5 !text-[13px] hidden lg:inline-flex">Manage Subscription</a>
-        <a href="/?service=website#connect" class="btn btn-primary !py-2 !px-6 hidden sm:inline-flex">Start your project</a>
+        <a href="https://billing.stripe.com/p/login/4gM00lbnqbFr9pbfkXgbm00" target="_blank" rel="noopener" class="btn btn-ghost btn-nav hidden lg:inline-flex">Manage Subscription</a>
+        <a href="/?service=website#connect" class="btn btn-primary btn-nav hidden sm:inline-flex">Start your project</a>
         <button id="mobileMenuBtn" class="lg:hidden w-[42px] h-[42px] rounded-xl border hairline bg-white/5 text-ink text-[17px] flex items-center justify-center" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">&#9776;</button>
       </div>
     
     </div>
-    <div class="offer-nav flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
+    <div class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
       <a class="navlink" href="/websites-starting-at-750">Websites from $750</a>
       <a class="navlink" href="/website-redesign">Website Redesign</a>
       <a class="navlink" href="/website-care">Website Care</a>
