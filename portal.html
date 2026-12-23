@@ -66,6 +66,9 @@
   .btn-primary:hover{background:var(--accent-hi); box-shadow:var(--shadow-btn-primary-hover);}
   .btn-ghost{color:var(--accent); border:1px solid var(--line-28);}
   .btn-ghost:hover{color:var(--accent-hi);}
+  .portal-shell{width:100%; max-width:480px; display:flex; flex-direction:column; align-items:center; gap:20px;}
+  .site-header{background:transparent; overflow:visible;}
+  .site-footer{color:var(--dim); font-size:13px; text-align:center;}
 </style>
 <script type="application/ld+json">
 {
@@ -105,17 +108,23 @@
   "telephone": "+1-762-227-9287"
 }
 </script>
+<link rel="stylesheet" href="/a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
   <div class="grain" aria-hidden="true"></div>
-  <main class="card">
+  <div class="portal-shell">
+  <header class="site-header">
     <div class="brand-lockup" style="margin:0 auto">
-<img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
-        <span class="brand-words">
-          <span class="brand-name">LUMINATE</span>
-          <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
-        </span>
+      <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
+      <span class="brand-words">
+        <span class="brand-name">LUMINATE</span>
+        <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
+      </span>
     </div>
+  </header>
+  <main id="main-content" class="card" tabindex="-1">
     <h1>The client portal is not available</h1>
     <p>Sign-in to the client portal has been turned off. For anything about your website, a change request or an invoice, get in touch and we will take care of it.</p>
     <div class="actions">
@@ -123,5 +132,8 @@
       <a class="btn btn-ghost" href="/">Back to the website</a>
     </div>
   </main>
+  <footer class="site-footer"><p>© 2026 Luminate Web Design &amp; Development LLC</p></footer>
+  </div>
+<script src="/a11y.js" defer></script>
 </body>
 </html>

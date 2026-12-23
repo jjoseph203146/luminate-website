@@ -11,6 +11,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/a11y.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luminate">
 <meta property="og:title" content="Pricing | Luminate Web Design &amp; Development">
@@ -355,15 +356,16 @@
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body class="grain">
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
-<section class="hero-bg relative overflow-hidden text-ink">
+
+<header class="site-header hero-bg relative text-ink">
   <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
-
   <div class="relative max-w-[1180px] mx-auto px-6">
-    <nav class="py-6" aria-label="Main">
+<nav class="py-6" aria-label="Main">
       <div class="flex items-center justify-between">
-      <a href="/" class="brand-lockup" aria-label="Luminate">
-        <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="Luminate logo" width="46" height="46">
+      <a href="/" class="brand-lockup">
+        <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
         <span class="brand-words">
           <span class="brand-name">LUMINATE</span>
           <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
@@ -384,12 +386,12 @@
       </div>
     
     </div>
-    <div class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
+    <nav class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
       <a class="navlink" href="/websites-starting-at-750">Websites from $750</a>
       <a class="navlink" href="/website-redesign">Website Redesign</a>
       <a class="navlink" href="/website-care">Website Care</a>
       <a class="navlink" href="/custom-web-apps">Custom Apps</a>
-    </div>
+    </nav>
 
     </nav>
 
@@ -410,7 +412,12 @@
         <a href="#packages" class="btn btn-ghost w-full">See packages</a>
       </div>
     </div>
-
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="hero-bg relative overflow-hidden text-ink">
+  <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
+  <div class="relative max-w-[1180px] mx-auto px-6">
     <div class="pt-4 lg:pt-14 pb-10 lg:pb-20">
       <p class="inline-flex items-center rounded-full border border-accent/40 bg-[rgba(232,226,212,.10)] px-3.5 py-2 text-[11px] sm:text-[12px] font-700 track-wide text-accent mb-4">CUSTOM WEBSITES STARTING AT $750</p>
       <h1 class="serif text-[30px] sm:text-[46px] lg:text-[54px] font-700 leading-[1.08] track-tight text-balance max-w-[820px]">Simple packages, honest pricing.</h1>
@@ -420,8 +427,10 @@
         <a href="#packages" class="btn btn-ghost btn-lg btn-stack">See packages</a>
       </div>
     </div>
+  
   </div>
 </section>
+
 
 <section id="packages" class="bg-navy2 py-16 sm:py-24" aria-labelledby="packages-heading">
   <div class="max-w-[1180px] mx-auto px-6">
@@ -691,12 +700,13 @@
   </div>
 </section>
 
+</main>
 <footer class="bg-navy2 border-t hairline pt-20 pb-10">
   <div class="max-w-[1180px] mx-auto px-6">
     <div class="grid md:grid-cols-[1.6fr_1fr_1fr_1fr] gap-10">
       <div>
         <div class="brand-lockup">
-          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="Luminate logo" width="46" height="46">
+          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
         <span class="brand-words">
           <span class="brand-name">LUMINATE</span>
           <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
@@ -763,5 +773,6 @@
   els.forEach(function(el){io.observe(el);});
 })();
 </script>
+<script src="/a11y.js" defer></script>
 </body>
 </html>

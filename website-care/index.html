@@ -11,6 +11,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/a11y.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luminate">
 <meta property="og:title" content="Website Maintenance & Care Plans Starting at $35/mo | Luminate Web Design">
@@ -217,7 +218,7 @@
   .fld:focus-visible{border-color:#E8E2D4;box-shadow:0 0 0 3px rgba(232,226,212,.35)}
   .fld.err{border-color:#E0796B}
   .flabel{display:block;margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.02em;color:#C4D1E2}
-  .flabel .opt{font-weight:500;color:#7E8DA0}
+  .flabel .opt{font-weight:500;color:#93A0B2}
   .form-note a{color:#E8E2D4;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(232,226,212,.4)}
   .form-note a:hover{text-decoration-color:#E8E2D4}
   .form-note a:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(232,226,212,.45);border-radius:4px}
@@ -231,13 +232,15 @@
 
 </head>
 <body class="grain">
-<section class="hero-bg relative overflow-hidden text-ink">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header hero-bg relative text-ink">
   <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
   <div class="relative max-w-[1180px] mx-auto px-6">
-    <nav class="pt-6" aria-label="Main">
+<nav class="pt-6" aria-label="Main">
       <div class="flex items-center justify-between">
-        <a href="/" class="brand-lockup" aria-label="Luminate">
-          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="Luminate logo" width="46" height="46">
+        <a href="/" class="brand-lockup">
+          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
           <span class="brand-words">
             <span class="brand-name">LUMINATE</span>
             <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
@@ -255,12 +258,12 @@
           <button id="mobileMenuBtn" class="lg:hidden w-[42px] h-[42px] rounded-xl border hairline bg-white/5 text-ink text-[17px] flex items-center justify-center" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">&#9776;</button>
         </div>
       </div>
-      <div class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pt-4 pb-2 text-[13px]" aria-label="Offers">
+      <nav class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pt-4 pb-2 text-[13px]" aria-label="Offers">
         <a class="navlink" href="/websites-starting-at-750">Websites from $750</a>
       <a class="navlink" href="/website-redesign">Website Redesign</a>
       <a class="navlink" href="/website-care" aria-current="page">Website Care</a>
       <a class="navlink" href="/custom-web-apps">Custom Apps</a>
-      </div>
+      </nav>
     </nav>
     <div id="mobileMenu" class="hidden lg:!hidden rounded-2xl border hairline bg-navy2/95 backdrop-blur mb-6 overflow-hidden">
       <a class="block px-6 py-4 text-[15px] border-b hairline text-dim" href="/websites-starting-at-750">Websites from $750</a>
@@ -277,6 +280,12 @@
         <a href="#start" class="btn btn-ghost w-full">Start your project</a>
       </div>
     </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="hero-bg relative overflow-hidden text-ink">
+  <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
+  <div class="relative max-w-[1180px] mx-auto px-6">
     <div class="pt-4 lg:pt-12 pb-10 lg:pb-20">
       <p class="inline-flex items-center rounded-full border border-accent/40 bg-[rgba(232,226,212,.10)] px-3.5 py-2 text-[11px] sm:text-[12px] font-700 track-wide text-accent mb-4">CARE FROM $35/MO</p>
       <h1 class="serif text-[30px] sm:text-[46px] lg:text-[54px] font-700 leading-[1.08] track-tight text-balance max-w-[860px]">Website care that keeps the site online.</h1>
@@ -287,8 +296,10 @@
       </div>
       <p class="mt-6 max-w-[640px] rounded-2xl border hairline bg-white/5 px-5 py-4 text-[15px] leading-relaxed text-ink"><strong class="text-accent font-700">First month of hosting &amp; care free.</strong> Included with a new website or a new care plan. Essential is $35, Professional is $50, and Growth Care is $99. The first month of the plan you choose is free. After that, the plan is month to month at that price.</p>
     </div>
+  
   </div>
 </section>
+
 
 <section class="bg-navy2 py-16 sm:py-24">
   <div class="max-w-[1180px] mx-auto px-6">
@@ -296,28 +307,28 @@
     <div class="grid lg:grid-cols-3 gap-5" data-reveal>
       <article class="surface rounded-2xl p-8 flex flex-col h-full">
         <div class="text-[11px] track-wide text-dim2 font-600">WEBSITE CARE PLAN</div>
-        <h3 class="text-[13px] track-wide font-700 text-ink uppercase mt-2">Essential Care</h3>
+        <h2 class="text-[13px] track-wide font-700 text-ink uppercase mt-2">Essential Care</h2>
         <div class="serif text-[38px] font-700 text-ink mt-3 leading-none">$35<span class="text-[16px] text-dim2 font-normal"> /month</span></div>
         <p class="text-[13.5px] text-dim mt-4 leading-relaxed">Up to 2 small updates per month. Initial response target: 2 business days.</p>
         <ul class="mt-5"><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Managed hosting</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>SSL</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Deployment management</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Routine maintenance</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Uptime checks</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Brief monthly service summary</li></ul>
       </article>
       <article class="floating ring-1 ring-accent/40 rounded-2xl p-8 flex flex-col h-full">
         <div class="text-[11px] track-wide text-accent font-700 mb-3">MIDDLE PLAN</div>
-        <h3 class="text-[13px] track-wide font-700 text-ink uppercase">Professional Care</h3>
+        <h2 class="text-[13px] track-wide font-700 text-ink uppercase">Professional Care</h2>
         <div class="serif text-[38px] font-700 text-ink mt-3 leading-none">$50<span class="text-[16px] text-dim2 font-normal"> /month</span></div>
         <p class="text-[13.5px] text-dim mt-4 leading-relaxed">Essential care, plus up to 3 small updates per month. Initial response target: 1 business day.</p>
         <ul class="mt-5"><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Monthly Google Search Console review</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Monthly performance report</li></ul>
       </article>
       <article class="surface rounded-2xl p-8 flex flex-col h-full">
         <div class="text-[11px] track-wide text-dim2 font-600">WEBSITE CARE PLAN</div>
-        <h3 class="text-[13px] track-wide font-700 text-ink uppercase mt-2">Growth Care</h3>
+        <h2 class="text-[13px] track-wide font-700 text-ink uppercase mt-2">Growth Care</h2>
         <div class="serif text-[38px] font-700 text-ink mt-3 leading-none">$99<span class="text-[16px] text-dim2 font-normal"> /month</span></div>
         <p class="text-[13.5px] text-dim mt-4 leading-relaxed">Professional care, plus up to 5 small updates per month. Priority response target: 1 business day.</p>
         <ul class="mt-5"><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>SEO and conversion opportunity review</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Recommendations</li><li class="flex gap-2 items-start text-[13px] text-dim py-2 border-b hairline"><span class="text-accent flex-none">✓</span>Priority support</li></ul>
       </article>
     </div>
     <div class="mt-8 surface rounded-2xl p-7" data-reveal>
-      <h3 class="text-[13px] track-wide font-700 text-ink uppercase">Good to know</h3>
+      <h2 class="text-[13px] track-wide font-700 text-ink uppercase">Good to know</h2>
       <p class="text-[14px] text-ink mt-3 leading-relaxed"><strong class="text-accent font-700">First month of hosting &amp; care free</strong> with a new website or a new care plan. After that, Essential is $35, Professional is $50, and Growth Care is $99, month to month.</p>
       <ul class="mt-4 grid gap-3 text-[13px] text-dim leading-relaxed">
         <li>Small updates are judged by complexity. Examples: changing business hours, replacing an image, or editing a short section of existing text. Unused updates do not roll over.</li>
@@ -361,7 +372,7 @@
     <p class="text-[15px] text-dim mt-3 leading-relaxed">If you already have a site and the last person who built it is gone, say what breaks and what you want changed. We'll say which care plan fits.</p>
     <form id="contactForm" data-form-name="website_care" class="surface rounded-2xl p-8 grid sm:grid-cols-2 gap-4 mt-8">
       <input type="hidden" name="subject" value="New project inquiry — Luminate Web Design">
-      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="hp-field" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
       <div>
         <label class="flabel" for="f-name">Your name</label>
         <input class="fld w-full" id="f-name" name="name" autocomplete="name" required>
@@ -408,12 +419,13 @@
   </div>
 </section>
 
+</main>
 <footer class="bg-navy2 border-t hairline pt-20 pb-10">
   <div class="max-w-[1180px] mx-auto px-6">
     <div class="grid md:grid-cols-[1.6fr_1fr_1fr_1fr] gap-10">
       <div>
         <div class="brand-lockup">
-          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="Luminate logo" width="46" height="46">
+          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
           <span class="brand-words">
             <span class="brand-name">LUMINATE</span>
             <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
@@ -457,5 +469,6 @@
   </div>
 </footer>
 <script src="/offer.js" defer></script>
+<script src="/a11y.js" defer></script>
 </body>
 </html>

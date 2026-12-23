@@ -11,6 +11,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/a11y.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -95,12 +96,15 @@
 </script>
 </head>
 <body class="grain">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
 <div class="notfound hero-bg relative overflow-hidden text-ink">
   <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
+  <header class="site-header relative w-full">
   <div class="relative max-w-[1180px] mx-auto px-6 w-full">
-    <nav class="py-6" aria-label="Main">
+<nav class="py-6" aria-label="Main">
       <div class="flex items-center justify-between">
-      <a href="/" class="brand-lockup" aria-label="Luminate">
+      <a href="/" class="brand-lockup">
         <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
         <span class="brand-words">
           <span class="brand-name">LUMINATE</span>
@@ -122,12 +126,12 @@
       </div>
     
     </div>
-    <div class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
+    <nav class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
       <a class="navlink" href="/websites-starting-at-750">Websites from $750</a>
       <a class="navlink" href="/website-redesign">Website Redesign</a>
       <a class="navlink" href="/website-care">Website Care</a>
       <a class="navlink" href="/custom-web-apps">Custom Apps</a>
-    </div>
+    </nav>
 
     </nav>
     <div id="mobileMenu" class="hidden lg:!hidden rounded-2xl border hairline bg-navy2/95 backdrop-blur mb-6 overflow-hidden">
@@ -145,7 +149,8 @@
       <div class="p-4"><a href="/?service=website#connect" class="btn btn-primary w-full">Start your project</a></div>
     </div>
   </div>
-  <main class="notfound-main relative w-full">
+</header>
+  <main id="main-content" class="notfound-main relative w-full" tabindex="-1">
     <div class="max-w-[1180px] mx-auto px-6 py-16">
       <p class="track-wide text-[12px] text-dim2 font-600 mb-5">404</p>
       <h1 class="serif text-[36px] sm:text-[52px] font-700 leading-[1.06] track-tight max-w-[640px]">This page isn’t on the site.</h1>
@@ -176,5 +181,6 @@
   });
 })();
 </script>
+<script src="/a11y.js" defer></script>
 </body>
 </html>

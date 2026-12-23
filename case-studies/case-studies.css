@@ -125,7 +125,7 @@
   font-size: 13px;
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: #7E8DA0;
+  color: #93A0B2;
 }
 .cs-headline {
   margin: 0;
@@ -151,7 +151,7 @@
   line-height: 1.7;
   color: #C4D1E2;
 }
-.cs-note { color: #7E8DA0; font-size: 13.5px; }
+.cs-note { color: #93A0B2; font-size: 13.5px; }
 
 .cs-stats {
   display: grid;
@@ -190,7 +190,7 @@
   font-weight: 600;
   letter-spacing: .18em;
   text-transform: uppercase;
-  color: #7E8DA0;
+  color: #93A0B2;
 }
 .cs-h2 {
   margin: 0 0 18px;
@@ -295,7 +295,7 @@
   font-size: 12px;
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: #7E8DA0;
+  color: #93A0B2;
 }
 
 .cs-quote {

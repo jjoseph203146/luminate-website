@@ -1,0 +1,100 @@
+/* Shared WCAG 2.1 AA helpers: skip link, focus rings, honeypot, contrast. */
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: 12px;
+  z-index: 10000;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #E8E2D4;
+  color: #0D1B2E;
+  font: 700 15px/1.2 Inter, system-ui, sans-serif;
+  text-decoration: none;
+  box-shadow: 0 12px 28px -16px rgba(0, 0, 0, .7);
+  transform: translateY(-160%);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: none;
+  outline: 3px solid #F4F7FB;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgba(13, 27, 46, .92);
+}
+
+.skip-link:hover {
+  background: #F3EEE3;
+}
+
+.skip-link:active {
+  transform: none;
+  background: #E8E2D4;
+}
+
+#main-content:focus {
+  outline: none;
+}
+
+#main-content:focus-visible {
+  outline: 3px solid #E8E2D4;
+  outline-offset: 4px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #E8E2D4;
+  outline-offset: 3px;
+}
+
+.hp-field {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.site-header {
+  position: relative;
+  overflow: hidden;
+  background: #0D1B2E;
+}
+
+.text-dim2,
+.flabel .opt,
+.price-chip span,
+.cs-kicker,
+.cs-note,
+.cs-eyebrow,
+.cs-cap {
+  color: #93A0B2;
+}
+
+.marquee-track span {
+  color: #8D9AAC;
+}
