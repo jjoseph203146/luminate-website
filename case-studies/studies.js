@@ -693,7 +693,6 @@
     STUDIES.forEach(function (study, index) {
       var card = el('a', 'cs-card');
       card.href = '/case-studies/' + study.id;
-      card.setAttribute('aria-label', 'Read the ' + study.client + ' case study');
 
       var result = el('p', 'cs-result');
       result.textContent = study.result;

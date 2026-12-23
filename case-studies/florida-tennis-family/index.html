@@ -11,6 +11,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/a11y.css">
 <link rel="stylesheet" href="/case-studies/case-studies.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luminate">
@@ -179,13 +180,15 @@
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body class="grain" data-study="florida-tennis-family">
-<section class="hero-bg relative overflow-hidden text-ink">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header hero-bg relative text-ink">
   <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
   <div class="relative max-w-[1180px] mx-auto px-6">
-    <nav class="py-6" aria-label="Main">
+<nav class="py-6" aria-label="Main">
       <div class="flex items-center justify-between">
-      <a href="/" class="brand-lockup" aria-label="Luminate">
-        <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="Luminate logo" width="46" height="46">
+      <a href="/" class="brand-lockup">
+        <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
         <span class="brand-words">
           <span class="brand-name">LUMINATE</span>
           <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
@@ -206,12 +209,12 @@
       </div>
     
     </div>
-    <div class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
+    <nav class="offer-nav hidden lg:flex flex-wrap items-center gap-x-5 gap-y-2 pb-4 text-[13px]" aria-label="Offers">
       <a class="navlink" href="/websites-starting-at-750">Websites from $750</a>
       <a class="navlink" href="/website-redesign">Website Redesign</a>
       <a class="navlink" href="/website-care">Website Care</a>
       <a class="navlink" href="/custom-web-apps">Custom Apps</a>
-    </div>
+    </nav>
 
     </nav>
     <div id="mobileMenu" class="hidden lg:!hidden rounded-2xl border hairline bg-navy2/95 backdrop-blur mb-6 overflow-hidden">
@@ -228,21 +231,30 @@
       <a class="block px-6 py-4 text-[15px] text-dim border-b hairline" href="https://billing.stripe.com/p/login/4gM00lbnqbFr9pbfkXgbm00" target="_blank" rel="noopener">Manage Subscription</a>
       <div class="p-4"><a href="/?service=website#connect" class="btn btn-primary w-full">Start your project</a></div>
     </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="hero-bg relative overflow-hidden text-ink">
+  <div class="absolute inset-0 hero-slabs opacity-25 pointer-events-none"></div>
+  <div class="relative max-w-[1180px] mx-auto px-6">
     <div id="case-hero" class="pt-4 lg:pt-10 pb-16"><h1 class="serif cs-headline">10+ club signups.</h1></div>
+  
   </div>
 </section>
+
 <section class="bg-navy py-16 sm:py-20">
   <div class="max-w-[1180px] mx-auto px-6">
     <div id="case-body"></div>
     <div id="case-study" hidden></div>
   </div>
 </section>
+</main>
 <footer class="bg-navy2 border-t hairline pt-20 pb-10">
   <div class="max-w-[1180px] mx-auto px-6">
     <div class="grid md:grid-cols-[1.6fr_1fr_1fr_1fr] gap-10">
       <div>
         <div class="brand-lockup">
-          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="Luminate logo" width="46" height="46">
+          <img class="brand-mark" src="/brand_assets/mark-header.svg" alt="" width="46" height="46">
         <span class="brand-words">
           <span class="brand-name">LUMINATE</span>
           <span class="brand-tag"><span class="brand-rule" aria-hidden="true"></span>Web Design &amp; Development<span class="brand-rule" aria-hidden="true"></span></span>
@@ -307,5 +319,6 @@
   els.forEach(function(el){io.observe(el);});
 })();
 </script>
+<script src="/a11y.js" defer></script>
 </body>
 </html>
