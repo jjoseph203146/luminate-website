@@ -82,7 +82,8 @@
         email: email.value.trim(),
         phone: field('f-phone'),
         projectType: field('f-type'),
-        message: (field('f-about') ? 'About their business: ' + field('f-about') + '\n\n' : '') + message.value.trim()
+        budget: field('f-budget'),
+        message: (field('f-about') ? 'About their business: ' + field('f-about') + '\n\n' : '') + (field('f-budget') ? 'Budget range: ' + field('f-budget') + '\n\n' : '') + message.value.trim()
       })
     }).catch(function () {});
 
@@ -100,6 +101,7 @@
           phone: field('f-phone'),
           about: field('f-about'),
           projectType: field('f-type'),
+          budget: field('f-budget'),
           message: message.value.trim()
         })
       });

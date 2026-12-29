@@ -20,7 +20,7 @@
         height: 678
       },
       lede: '10+ inquiries in the first 2 months, and all of them became paying customers, mostly for the youth clinic.',
-      person: 'Coach Jordan Dingle, Head Coach and Founder, trains at Newman Tennis Center.',
+      person: 'Coach Jordan Dingle, Head Coach and Founder, J15 Tennis Academy.',
       stats: [
         { value: '46', label: 'Search clicks at a 9.9% click rate' },
         { value: '98', label: 'Lighthouse performance, desktop' },
@@ -247,7 +247,7 @@
       contactPath: '/contact',
       result: 'A ministry homepage that took 20.6 seconds to show on a phone now shows in 1.2.',
       headline: 'A ministry homepage that took 20.6 seconds to show on a phone now shows in 1.2.',
-      cardLine: 'A ministry with no website before, now easy to understand, join, and contact.',
+      cardLine: 'A ministry with no website before. The homepage that followed took 20.6 seconds on a phone and now shows in 1.2.',
       cardImage: {
         src: '/images/case-studies/hope-home-desktop.webp',
         alt: 'There Is H.O.P.E. Ministries homepage on a desktop screen.',
@@ -748,7 +748,8 @@
     backLink.href = '/case-studies';
     backLink.textContent = 'Case studies';
     kicker.appendChild(backLink);
-    kicker.appendChild(document.createTextNode(' \u00b7 ' + study.client + ' \u00b7 ' + study.location));
+    kicker.appendChild(document.createTextNode(' \u00b7 ' + study.client));
+    if (study.location) kicker.appendChild(document.createTextNode(' \u00b7 ' + study.location));
     root.appendChild(kicker);
 
     var h1 = el('h1', 'serif cs-headline cs-hero-bit');

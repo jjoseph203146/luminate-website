@@ -5,10 +5,13 @@ export interface Submission {
   phone: string
   about: string
   projectType: string
+  budget: string
   message: string
 }
 
 export type ValidationResult = { ok: true; value: Submission } | { ok: false; errors: Partial<Record<keyof Submission, string>> }
+
+export const BUDGET_RANGES = ['$750–1,500', '$1,500–3,500', '$3,500+'] as const
 
 // Control characters (incl. CR/LF) are never legitimate in single-line fields and enable email-header injection.
 const CONTROL = /[\u0000-\u001F\u007F]/g
@@ -30,6 +33,7 @@ export function validateSubmission(body: unknown): ValidationResult {
   const phone = singleLine(b.phone)
   const about = multiLine(b.about)
   const projectType = singleLine(b.projectType)
+  const budget = singleLine(b.budget)
   const emailRaw = typeof b.email === 'string' ? b.email.trim() : ''
   const message = multiLine(b.message)
 
@@ -44,10 +48,11 @@ export function validateSubmission(body: unknown): ValidationResult {
   if (phone && !PHONE.test(phone)) errors.phone = 'Please enter a valid phone number.'
   if (about.length > 500) errors.about = 'Please keep this to 500 characters or fewer.'
   if (projectType.length > 80) errors.projectType = 'Invalid selection.'
+  if (budget && !(BUDGET_RANGES as readonly string[]).includes(budget)) errors.budget = 'Please choose a budget range from the list.'
 
   if (message.length < 2) errors.message = 'Please tell us a little about your project.'
   else if (message.length > 3000) errors.message = 'Message must be 3,000 characters or fewer.'
 
   if (Object.keys(errors).length) return { ok: false, errors }
-  return { ok: true, value: { name, email: emailRaw, business, phone, about, projectType, message } }
+  return { ok: true, value: { name, email: emailRaw, business, phone, about, projectType, budget, message } }
 }
