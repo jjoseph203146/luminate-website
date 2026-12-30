@@ -18,6 +18,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="/a11y.css">
+<link rel="stylesheet" href="/results.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luminate">
 <meta property="og:title" content="Web Design &amp; Custom Software | Luminate · Augusta, GA">
@@ -257,31 +258,64 @@
 
 
 <!-- ============ OUTCOMES ============ -->
+<!-- Result cards are listed in /data/results.json. Keep this HTML in sync so the claims stay visible without JavaScript. -->
 <section id="outcomes" class="bg-navy py-12 sm:py-16" aria-labelledby="outcomes-heading">
   <div class="max-w-[1180px] mx-auto px-6">
-    <div class="mb-8 max-w-[640px]" data-reveal>
-      <p class="track-wide text-[12px] text-dim2 font-600 mb-3">RESULTS</p>
-      <h2 id="outcomes-heading" class="serif text-[28px] sm:text-[36px] font-600 track-tight leading-tight">What the work has already done</h2>
+    <div class="results-head" data-reveal>
+      <div class="max-w-[640px]">
+        <p class="track-wide text-[12px] text-dim2 font-600 mb-3">RESULTS</p>
+        <h2 id="outcomes-heading" class="serif text-[28px] sm:text-[36px] font-600 track-tight leading-tight">What the work has already done</h2>
+      </div>
+      <div class="results-nav">
+        <button type="button" id="resultsPrev" class="results-nav-btn" aria-controls="resultsTrack" aria-label="Previous result" disabled>
+          <span aria-hidden="true">‹</span>
+        </button>
+        <button type="button" id="resultsNext" class="results-nav-btn" aria-controls="resultsTrack" aria-label="Next result">
+          <span aria-hidden="true">›</span>
+        </button>
+      </div>
     </div>
-    <div class="grid md:grid-cols-2 gap-5" data-reveal>
-      <a href="/case-studies/j15-tennis-academy" class="card-hover surface rounded-2xl overflow-hidden flex flex-col h-full">
-        <div class="aspect-[16/9] w-full relative overflow-hidden"><img src="/images/case-studies/j15-home-desktop.webp" alt="J15 Tennis Academy homepage on a desktop screen" width="1200" height="678" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover"></div>
-        <div class="p-6 flex flex-col flex-1">
-          <p class="text-[11px] track-wide text-accent font-700">J15 Tennis Academy</p>
-          <h3 class="serif text-[22px] font-600 text-ink mt-2 leading-snug">10+ paying clients in 2 months</h3>
-          <p class="text-[13.5px] text-dim mt-3 leading-relaxed">The academy had social media and no website. The site takes lesson requests, and those first inquiries became paying customers.</p>
-          <span class="textlink text-[13px] mt-4">Read the case study</span>
-        </div>
-      </a>
-      <a href="/case-studies/mondi-outdoor-services" class="card-hover surface rounded-2xl overflow-hidden flex flex-col h-full">
-        <div class="aspect-[16/9] w-full relative overflow-hidden"><img src="/images/case-studies/mondi-home-desktop.webp" alt="Mondi Outdoor Services homepage on a desktop screen" width="1200" height="800" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover"></div>
-        <div class="p-6 flex flex-col flex-1">
-          <p class="text-[11px] track-wide text-accent font-700">Mondi Outdoor Services</p>
-          <h3 class="serif text-[22px] font-600 text-ink mt-2 leading-snug">15+ quote requests since launch</h3>
-          <p class="text-[13.5px] text-dim mt-3 leading-relaxed">A lawn care company with no website. The site launched Oct 25, 2026, and by December it had 15+ quote-form submissions.</p>
-          <span class="textlink text-[13px] mt-4">Read the case study</span>
-        </div>
-      </a>
+    <div class="results-scroller" data-reveal>
+      <div id="resultsTrack" class="results-track" tabindex="0" role="region" aria-label="Client results">
+        <a href="/case-studies/j15-tennis-academy" class="results-card card-hover surface rounded-2xl" data-result-card="j15-tennis-academy">
+          <div class="results-card-media"><img src="/images/case-studies/j15-home-desktop.webp" alt="J15 Tennis Academy homepage on a desktop screen" width="1200" height="678" loading="lazy" decoding="async"></div>
+          <div class="results-card-body">
+            <p class="results-card-client">J15 Tennis Academy</p>
+            <h3 class="results-card-headline">10+ paying clients in 2 months</h3>
+            <p class="results-card-copy">The academy had social media and no website. The site takes lesson requests, and those first inquiries became paying customers.</p>
+            <span class="results-card-link">Read the case study</span>
+          </div>
+        </a>
+        <a href="/case-studies/mondi-outdoor-services" class="results-card card-hover surface rounded-2xl" data-result-card="mondi-outdoor-services">
+          <div class="results-card-media"><img src="/images/case-studies/mondi-home-desktop.webp" alt="Mondi Outdoor Services homepage on a desktop screen" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <div class="results-card-body">
+            <p class="results-card-client">Mondi Outdoor Services</p>
+            <h3 class="results-card-headline">15+ quote requests since launch</h3>
+            <p class="results-card-copy">A lawn care company with no website. The site launched Oct 25, 2026, and by December it had 15+ quote-form submissions.</p>
+            <span class="results-card-link">Read the case study</span>
+          </div>
+        </a>
+        <a href="/case-studies/florida-tennis-family" class="results-card card-hover surface rounded-2xl" data-result-card="florida-tennis-family">
+          <div class="results-card-media"><img src="/images/case-studies/florida-tennis-family-home-desktop.webp" alt="Florida Tennis Family homepage on a desktop screen, with paths to find a club or register a club." width="1200" height="844" loading="lazy" decoding="async"></div>
+          <div class="results-card-body">
+            <p class="results-card-client">Florida Tennis Family</p>
+            <h3 class="results-card-headline">10+ club signups</h3>
+            <p class="results-card-copy">As of December 2026, it has brought in 10+ club signups.</p>
+            <span class="results-card-link">Read the case study</span>
+          </div>
+        </a>
+        <a href="/case-studies/there-is-hope-ministries" class="results-card card-hover surface rounded-2xl" data-result-card="there-is-hope-ministries">
+          <div class="results-card-media"><img src="/images/case-studies/hope-home-desktop.webp" alt="There Is H.O.P.E. Ministries homepage on a desktop screen." width="1200" height="844" loading="lazy" decoding="async"></div>
+          <div class="results-card-body">
+            <p class="results-card-client">There Is H.O.P.E. Ministries</p>
+            <h3 class="results-card-headline">A ministry homepage that took 20.6 seconds to show on a phone now shows in 1.2.</h3>
+            <p class="results-card-copy">A Dec 2, 2026 Lighthouse run scored mobile and desktop performance at 100, with mobile Largest Contentful Paint of 1.2 seconds.</p>
+            <span class="results-card-link">Read the case study</span>
+          </div>
+        </a>
+      </div>
+      <p class="results-hint">Swipe to see more results.</p>
+      <p id="resultsStatus" class="visually-hidden" aria-live="polite"></p>
     </div>
   </div>
 </section>
@@ -640,6 +674,7 @@
 
 <script src="/quote-package.js" defer></script>
 <script src="/home.js" defer></script>
+<script src="/results.js" defer></script>
 <script src="/reviews-badge.js" defer></script>
 <script src="/a11y.js" defer></script>
 <script src="/site-chrome.js" defer></script>
