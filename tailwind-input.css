@@ -2,7 +2,5 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Offer links stay in the desktop header. On smaller screens they live in the hamburger menu. */
-@media (max-width: 1023px) {
-  .offer-nav { display: none !important; }
-}
+/* Header offer-nav was removed; keep the selector inert if any cached markup remains. */
+.offer-nav { display: none !important; }

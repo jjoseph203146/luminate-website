@@ -85,6 +85,145 @@ summary:focus-visible,
   background: #0D1B2E;
 }
 
+/* New header logo. Footer still uses the previous text lockup. */
+.site-logo-link {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  max-width: min(297px, calc(100vw - 118px));
+  text-decoration: none;
+  border-radius: 8px;
+  transition: opacity 0.25s, transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.site-logo-link picture,
+.site-logo {
+  display: block;
+  height: 46px;
+  width: auto;
+  max-width: 100%;
+}
+
+.site-logo-link:hover {
+  opacity: 0.92;
+}
+
+.site-logo-link:active {
+  transform: translateY(1px);
+  opacity: 0.88;
+}
+
+.site-logo-link:focus-visible {
+  outline: 3px solid #E8E2D4;
+  outline-offset: 3px;
+}
+
+@media (min-width: 640px) {
+  .site-logo-link picture,
+  .site-logo {
+    height: 54px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-logo-link {
+    max-width: 238px;
+  }
+
+  .site-logo-link picture,
+  .site-logo {
+    height: 48px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .site-logo-link {
+    max-width: 297px;
+  }
+
+  .site-logo-link picture,
+  .site-logo {
+    height: 60px;
+  }
+}
+
+/* Restored lockup styles for the footer and homepage brand panel.
+   These rules were dropped from styles.css during an earlier rebuild. */
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  max-width: 100%;
+  color: inherit;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: block;
+  max-width: none;
+}
+
+.brand-words {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.brand-name {
+  font-family: Montserrat, Inter, system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  color: #F5F5F7;
+  white-space: nowrap;
+}
+
+.brand-tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #A7AFBC;
+  white-space: nowrap;
+}
+
+.brand-rule {
+  width: 10px;
+  height: 1px;
+  flex: none;
+  background: #3B6CFF;
+}
+
+@media (min-width: 640px) {
+  .brand-mark {
+    width: 46px;
+    height: 46px;
+  }
+
+  .brand-name {
+    font-size: 24px;
+  }
+
+  .brand-tag {
+    font-size: 12px;
+  }
+}
+
 .text-dim2,
 .flabel .opt,
 .price-chip span,
