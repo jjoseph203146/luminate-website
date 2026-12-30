@@ -128,6 +128,7 @@ function details(p: Submission): React.ReactNode[] {
   if (p.business) rows.push(field('Business', p.business))
   if (p.phone) rows.push(field('Phone', p.phone))
   if (p.projectType) rows.push(field('Service', p.projectType))
+  if (p.package) rows.push(field('Package', p.package))
   if (p.budget) rows.push(field('Budget', p.budget))
   if (p.about) rows.push(field('About the business', p.about))
   rows.push(messageBlock(p.message))
