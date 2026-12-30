@@ -159,8 +159,11 @@
         email: email.value.trim(),
         phone: document.getElementById('f-phone').value.trim(),
         projectType: document.getElementById('f-type').value,
+        budget: document.getElementById('f-budget') ? document.getElementById('f-budget').value : '',
         message: (document.getElementById('f-about').value.trim()
           ? 'About their business: ' + document.getElementById('f-about').value.trim() + '\n\n'
+          : '') + (document.getElementById('f-budget') && document.getElementById('f-budget').value
+          ? 'Budget range: ' + document.getElementById('f-budget').value + '\n\n'
           : '') + message.value.trim()
       })
     }).catch(function(){});
@@ -180,6 +183,7 @@
           phone: document.getElementById('f-phone').value.trim(),
           about: document.getElementById('f-about').value.trim(),
           projectType: document.getElementById('f-type').value,
+          budget: document.getElementById('f-budget') ? document.getElementById('f-budget').value : '',
           message: message.value.trim()
         })
       });
