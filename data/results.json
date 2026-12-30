@@ -1,0 +1,70 @@
+[
+  {
+    "id": "j15-tennis-academy",
+    "client": "J15 Tennis Academy",
+    "headline": "10+ paying clients in 2 months",
+    "supporting": "The academy had social media and no website. The site takes lesson requests, and those first inquiries became paying customers.",
+    "href": "/case-studies/j15-tennis-academy",
+    "linkLabel": "Read the case study",
+    "image": {
+      "src": "/images/case-studies/j15-home-desktop.webp",
+      "alt": "J15 Tennis Academy homepage on a desktop screen",
+      "width": 1200,
+      "height": 678
+    },
+    "sourcePage": "https://luminatewebdesign.com/case-studies/j15-tennis-academy",
+    "sourceQuote": "From social-media-only to 10+ paying clients in 2 months.",
+    "sourceQuoteSupporting": "10+ inquiries in the first 2 months, and all of them became paying customers, mostly for the youth clinic."
+  },
+  {
+    "id": "mondi-outdoor-services",
+    "client": "Mondi Outdoor Services",
+    "headline": "15+ quote requests since launch",
+    "supporting": "A lawn care company with no website. The site launched Oct 25, 2026, and by December it had 15+ quote-form submissions.",
+    "href": "/case-studies/mondi-outdoor-services",
+    "linkLabel": "Read the case study",
+    "image": {
+      "src": "/images/case-studies/mondi-home-desktop.webp",
+      "alt": "Mondi Outdoor Services homepage on a desktop screen",
+      "width": 1200,
+      "height": 800
+    },
+    "sourcePage": "https://luminatewebdesign.com/case-studies/mondi-outdoor-services",
+    "sourceQuote": "15+ quote requests since launch.",
+    "sourceQuoteSupporting": "Mondi Outdoor Services is a lawn-care and landscaping company serving Athens and Augusta, GA. The site launched on Oct 25, 2026. As of December, it has brought in 15+ quote-form submissions."
+  },
+  {
+    "id": "florida-tennis-family",
+    "client": "Florida Tennis Family",
+    "headline": "10+ club signups",
+    "supporting": "As of December 2026, it has brought in 10+ club signups.",
+    "href": "/case-studies/florida-tennis-family",
+    "linkLabel": "Read the case study",
+    "image": {
+      "src": "/images/case-studies/florida-tennis-family-home-desktop.webp",
+      "alt": "Florida Tennis Family homepage on a desktop screen, with paths to find a club or register a club.",
+      "width": 1200,
+      "height": 844
+    },
+    "sourcePage": "https://luminatewebdesign.com/case-studies/florida-tennis-family",
+    "sourceQuote": "10+ club signups.",
+    "sourceQuoteSupporting": "As of December 2026, it has brought in 10+ club signups."
+  },
+  {
+    "id": "there-is-hope-ministries",
+    "client": "There Is H.O.P.E. Ministries",
+    "headline": "A ministry homepage that took 20.6 seconds to show on a phone now shows in 1.2.",
+    "supporting": "A Dec 2, 2026 Lighthouse run scored mobile and desktop performance at 100, with mobile Largest Contentful Paint of 1.2 seconds.",
+    "href": "/case-studies/there-is-hope-ministries",
+    "linkLabel": "Read the case study",
+    "image": {
+      "src": "/images/case-studies/hope-home-desktop.webp",
+      "alt": "There Is H.O.P.E. Ministries homepage on a desktop screen.",
+      "width": 1200,
+      "height": 844
+    },
+    "sourcePage": "https://luminatewebdesign.com/case-studies/there-is-hope-ministries",
+    "sourceQuote": "A ministry homepage that took 20.6 seconds to show on a phone now shows in 1.2.",
+    "sourceQuoteSupporting": "A Dec 2, 2026 Lighthouse run scored mobile and desktop performance at 100, with mobile Largest Contentful Paint of 1.2 seconds."
+  }
+]
