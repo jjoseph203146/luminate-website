@@ -16,13 +16,14 @@
 - Custom Systems — $3,500+ starting — applications, portals, e-commerce, automations, and integrations
 - Website Care Plans (month-to-month, billed separately from the project) — Essential $35/month (managed hosting, SSL, deployment management, routine maintenance, uptime checks, monthly service summary, up to 2 small updates per month, 2-business-day response target); Professional $50/month (adds monthly Search Console review and performance report, up to 3 small updates, 1-business-day response target); Growth $99/month (adds SEO and conversion opportunity review, recommendations, priority support, up to 5 small updates, priority 1-business-day response target). Custom Systems management is quoted case by case.
 - Personal Website — $350 — for individuals and unestablished side hustles. Up to 3 template pages, 1 revision round, paid in full, and $35/month Essential care is required.
+- Business websites require a monthly care plan unless the client's agreement says otherwise, for example a design-only agreement.
 
 ## Pages
 
 - [Home](https://luminatewebdesign.com/): services, pricing, selected work, and contact form
 - [Websites starting at $750](https://luminatewebdesign.com/websites-starting-at-750): custom small business websites. Launch starts at $750. Growth is $1,500+. Custom Systems are $3,500+. Care is $35, $50, or $99 a month. First month of hosting and care is free with a new website.
 - [Website Redesign](https://luminatewebdesign.com/website-redesign): redesign a slow or outdated small business site so it brings in calls. Growth starts at $1,500. Launch starts at $750 for a shorter rebuild.
-- [Website Care](https://luminatewebdesign.com/website-care): maintenance and care from $35, $50, or $99 a month. Hosting, updates, and edits. First month of hosting and care is free with a new website or a new care plan.
+- [Website Care](https://luminatewebdesign.com/website-care): maintenance and care from $35, $50, or $99 a month. Hosting, updates, and edits. First month of hosting and care is free with a new website. Business websites require a monthly care plan unless the agreement says otherwise, for example a design-only agreement. Personal websites require $35/month Essential care.
 - [Custom Web Apps](https://luminatewebdesign.com/custom-web-apps): portals, booking systems, and custom software. Custom Systems start at $3,500.
 - [Contact](https://luminatewebdesign.com/contact): project inquiry form
 - [Portfolio](https://luminatewebdesign.com/portfolio): selected websites built for contractors, restaurants, ministries, nonprofits, and growing businesses

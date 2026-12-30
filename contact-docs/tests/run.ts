@@ -39,7 +39,7 @@ function makeMailer(fail?: (m: MailMessage) => boolean) {
 }
 const goodBody = (token: string, over: Record<string, unknown> = {}) => ({
   name: 'Jane Whitfield', email: 'jane@example.com', business: 'Whitfield Catering', phone: '(706) 555-0123', about: 'Catering in Evans',
-  projectType: 'Website Design & Build', budget: '$750–1,500', message: 'I need a new website with online inquiries.', botcheck: false, token, ...over,
+  projectType: 'Website Design & Build', package: 'Launch', budget: '$750–1,500', message: 'I need a new website with online inquiries.', botcheck: false, token, ...over,
 })
 async function newHandler(mailer: Mailer, env: Record<string, string | undefined> = {}) {
   setEnv(env); _resetMemoryLimiter()
@@ -59,6 +59,12 @@ async function main() {
     assert.ok(withBudget.ok); if (withBudget.ok) assert.equal(withBudget.value.budget, '$1,500–3,500')
     const badBudget = validateSubmission({ name: 'Ada Lovelace', email: 'ada@example.com', message: 'Hello there', budget: 'under $100' })
     assert.ok(!badBudget.ok); if (!badBudget.ok) assert.equal(badBudget.errors.budget, 'Please choose a budget range from the list.')
+    const withPackage = validateSubmission({ name: 'Ada Lovelace', email: 'ada@example.com', message: 'Hello there', package: 'Launch' })
+    assert.ok(withPackage.ok); if (withPackage.ok) assert.equal(withPackage.value.package, 'Launch')
+    const emptyPackage = validateSubmission({ name: 'Ada Lovelace', email: 'ada@example.com', message: 'Hello there' })
+    assert.ok(emptyPackage.ok); if (emptyPackage.ok) assert.equal(emptyPackage.value.package, '')
+    const badPackage = validateSubmission({ name: 'Ada Lovelace', email: 'ada@example.com', message: 'Hello there', package: 'Gold Plan' })
+    assert.ok(!badPackage.ok); if (!badPackage.ok) assert.equal(badPackage.errors.package, 'Please choose a package from the list.')
   })
   await test('invalid input is rejected with per-field errors', () => {
     const r = validateSubmission({ name: 'A', email: 'nope', phone: 'abc', message: '' })
@@ -101,22 +107,22 @@ async function main() {
   })
   await test('emails render every field with branding and escape user content; reply-to is the visitor', async () => {
     setEnv(); const cfg = loadConfig(); const { sent, mailer } = makeMailer()
-    await sendSubmissionEmails(cfg, mailer, { name: '<b>Eve</b> Test', email: 'eve@example.com', business: 'Eve <script>x</script> LLC', phone: '706-555-0100', about: 'About <i>me</i>', projectType: 'Personal Website', budget: '$750–1,500', message: 'Line one\nLine <img src=x onerror=alert(1)> two' }, { reference: 'ABC12345', visitorRef: 'v1' })
+    await sendSubmissionEmails(cfg, mailer, { name: '<b>Eve</b> Test', email: 'eve@example.com', business: 'Eve <script>x</script> LLC', phone: '706-555-0100', about: 'About <i>me</i>', projectType: 'Personal Website', package: 'Personal Website', budget: '$750–1,500', message: 'Line one\nLine <img src=x onerror=alert(1)> two' }, { reference: 'ABC12345', visitorRef: 'v1' })
     const [internal, confirm] = sent
     assert.deepEqual(internal.to, ['owner@luminatewebdesign.com']); assert.deepEqual(confirm.to, ['eve@example.com'])
     assert.equal(internal.replyTo, 'eve@example.com'); assert.match(internal.subject, /^New project inquiry — /); assert.ok(!/[\r\n]/.test(internal.subject))
     for (const m of sent) { assert.ok(!m.html.includes('<script>') && !m.html.includes('<img src=x') && !m.html.includes('<b>Eve')); assert.ok(m.html.includes('#0D1B2E') && m.html.includes('#E8E2D4')); assert.ok(m.text.length > 50); assert.ok(!/TEST EMAIL/.test(m.html)) }
-    assert.match(confirm.html, /Thank you,/); assert.match(confirm.html, /Personal Website/); assert.match(confirm.html, /706-555-0100/); assert.match(confirm.html, /\$750–1,500/); assert.match(internal.html, /\$750–1,500/)
+    assert.match(confirm.html, /Thank you,/); assert.match(confirm.html, /Personal Website/); assert.match(confirm.html, /706-555-0100/); assert.match(confirm.html, /\$750–1,500/); assert.match(internal.html, /\$750–1,500/); assert.match(internal.html, /Package/); assert.match(confirm.html, /Personal Website/)
   })
   await test('confirmation can be switched off; a failed confirmation does not fail the submission; a failed notification does', async () => {
     setEnv({ CONTACT_SEND_CONFIRMATION: 'off' }); let m = makeMailer()
-    await sendSubmissionEmails(loadConfig(), m.mailer, { name: 'Jane Doe', email: 'j@example.com', business: '', phone: '', about: '', projectType: '', budget: '', message: 'hello there' }, { reference: 'R', visitorRef: 'v' })
+    await sendSubmissionEmails(loadConfig(), m.mailer, { name: 'Jane Doe', email: 'j@example.com', business: '', phone: '', about: '', projectType: '', package: '', budget: '', message: 'hello there' }, { reference: 'R', visitorRef: 'v' })
     assert.equal(m.sent.length, 1)
     setEnv(); m = makeMailer((x) => x.to[0] === 'j@example.com')
-    const r = await sendSubmissionEmails(loadConfig(), m.mailer, { name: 'Jane Doe', email: 'j@example.com', business: '', phone: '', about: '', projectType: '', budget: '', message: 'hello there' }, { reference: 'R', visitorRef: 'v' })
+    const r = await sendSubmissionEmails(loadConfig(), m.mailer, { name: 'Jane Doe', email: 'j@example.com', business: '', phone: '', about: '', projectType: '', package: '', budget: '', message: 'hello there' }, { reference: 'R', visitorRef: 'v' })
     assert.equal(r.confirmation, null); assert.match(String(r.confirmationError), /boom/)
     m = makeMailer((x) => x.to[0].startsWith('owner@'))
-    await assert.rejects(sendSubmissionEmails(loadConfig(), m.mailer, { name: 'Jane Doe', email: 'j@example.com', business: '', phone: '', about: '', projectType: '', budget: '', message: 'hello there' }, { reference: 'R', visitorRef: 'v' }), /internal notification failed/)
+    await assert.rejects(sendSubmissionEmails(loadConfig(), m.mailer, { name: 'Jane Doe', email: 'j@example.com', business: '', phone: '', about: '', projectType: '', package: '', budget: '', message: 'hello there' }, { reference: 'R', visitorRef: 'v' }), /internal notification failed/)
   })
 
   await test('happy path: two emails, success reply, and no personal data in logs', async () => {
@@ -126,6 +132,7 @@ async function main() {
       const token = await h.token(); h.advance(MIN_AGE_MS + 500)
       const res = fakeRes(); await h.handler(fakeReq('POST', goodBody(token, { message: 'SECRET-MESSAGE-BODY call me' })), res)
       assert.equal(res.code, 200); assert.equal(res.body.ok, true); assert.equal(sent.length, 2)
+      assert.match(sent[0].html, /Launch/); assert.match(sent[0].text, /Launch/)
     } finally { console.log = o1; console.error = o2 }
     const all = logs.join('\n'); assert.ok(all.includes('submission received'))
     for (const pii of ['SECRET-MESSAGE-BODY', 'jane@example.com', 'Jane Whitfield', '555-0123', 'Whitfield Catering']) assert.ok(!all.includes(pii), `log leaked ${pii}`)

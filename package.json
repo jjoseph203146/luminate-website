@@ -6,7 +6,8 @@
   "scripts": {
     "build:css": "tailwindcss -i tailwind-input.css -o styles.css --minify",
     "test:test-store": "tsc -p test-store-docs/tsconfig.test.json && node .test-build/test-store-docs/tests/run.js",
-    "test:contact": "tsc -p contact-docs/tsconfig.test.json && node .test-build-contact/contact-docs/tests/run.js"
+    "test:contact": "tsc -p contact-docs/tsconfig.test.json && node .test-build-contact/contact-docs/tests/run.js",
+    "test:reviews": "tsc -p reviews-docs/tsconfig.test.json && node .test-build-reviews/reviews-docs/tests/run.js"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",

@@ -44,5 +44,5 @@ If a variable is missing, Vercel Logs show `"msg":"misconfigured"` with the exac
   If only the visitor confirmation fails, the submission still counts as sent and a warning is logged.
 
 ## Testing
-- Automated: `npm install && npm run test:contact` (13 tests: validation, injection, tokens, rate limit, rendering/escaping, every rejection path, no PII in logs).
+- Automated: `npm install && npm run test:contact` (validation, injection, tokens, rate limit, rendering/escaping, package field, every rejection path, no PII in logs).
 - By hand: submit the live form, confirm the notification arrives (reply-to = the visitor) and the confirmation arrives, and check Vercel Logs.
